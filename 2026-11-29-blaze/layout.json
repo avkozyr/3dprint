@@ -1,0 +1,28 @@
+{
+  "design": "Blaze",
+  "source": "blaze.fillet",
+  "printer": "Bambu Lab A1 mini 0.4 nozzle",
+  "filaments": {
+    "plate1-yellow.3mf": {"material": "SUNLU PETG glow", "colour": "yellow", "preset": "SUNLU PETG @BBL A1M"},
+    "plate2-black.3mf": {"material": "SUNLU PETG HF", "colour": "black", "preset": "Generic PETG HF @BBL A1M"},
+    "plate3-white.3mf": {"material": "SUNLU PLA+", "colour": "white", "preset": "SUNLU PLA+ @BBL A1M"}
+  },
+  "plates": {
+    "plate1-yellow.3mf": ["Head", "Rod top", "Rod mid", "Rod low"],
+    "plate2-black.3mf": ["Stand", "Cross top", "Cross mid", "Cross low", "Pupils"],
+    "plate3-white.3mf": ["Fire", "Eyes"]
+  },
+  "moves": {
+    "Head": {"rotate": {"axis": "x", "angle": 180, "center": [0, 0, 0]}, "translate": [-50, 30, 117.5]},
+    "Rod top": {"translate": [-50, -45, -68.2]},
+    "Rod mid": {"translate": [10, -45, -30.2]},
+    "Rod low": {"translate": [62, -45, -6.2]},
+    "Stand": {"translate": [-45, 0, 0]},
+    "Cross top": {"translate": [20, 35, -76]},
+    "Cross mid": {"translate": [20, -30, -50]},
+    "Cross low": {"translate": [65, 35, -26]},
+    "Pupils": {"translate": [65, -15, -105.5]},
+    "Fire": {"translate": [0, 0, -85.5]},
+    "Eyes": {"translate": [40, 14.5, -105.5]}
+  }
+}

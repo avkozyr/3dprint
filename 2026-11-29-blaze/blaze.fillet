@@ -1,0 +1,4640 @@
+{
+  "bodyColors" : {
+    "05EE3048-38BA-4BE2-B39B-B781F28384FE" : "#F2D21F",
+    "1ACB1CFD-8346-462A-8BF0-DEE77F63A80B" : "#F2D21F",
+    "1B31C4E9-D319-4789-9CE9-E8ED0FD11929" : "#2A2A2A",
+    "1BEF2CC9-A655-4911-8676-241A56875CD7" : "#F2D21F",
+    "1F8485FC-5C09-402E-BAB3-59690715E352" : "#F5F5F5",
+    "63E8BD31-B988-4A0A-8E5E-A8D25C9AB0DC" : "#2A2A2A",
+    "787AF652-1B86-4AA9-B3B6-C915B32D119E" : "#2A2A2A",
+    "9EE9A09C-56B5-4D78-8921-C60FDEC8745E" : "#F5F5F5",
+    "BA4EEB6E-AE08-4026-B383-5113148EF158" : "#2A2A2A",
+    "E1CC45AF-EAEB-4AE2-878A-56517F29AF18" : "#2A2A2A",
+    "E2B484DC-1C07-4D0F-A9EF-8827E5C8AA4B" : "#F2D21F"
+  },
+  "features" : [
+    {
+      "id" : "63E8BD31-B988-4A0A-8E5E-A8D25C9AB0DC",
+      "kind" : {
+        "dimensions" : [
+          "64",
+          "64",
+          "4"
+        ],
+        "kind" : "box",
+        "operation" : "newBody",
+        "plane" : {
+          "offset" : "0",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Stand",
+      "suppressed" : false
+    },
+    {
+      "id" : "C03402DE-076C-4025-A09C-94336B83C74A",
+      "kind" : {
+        "plane" : {
+          "offset" : "0",
+          "plane" : "xz",
+          "type" : "standard"
+        },
+        "shapes" : [
+          {
+            "construction" : false,
+            "id" : "14254C36-CEB8-48F5-8A23-EC5E3FBFF0FE",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "0",
+                  "y" : "3"
+                },
+                {
+                  "x" : "6.25",
+                  "y" : "3"
+                },
+                {
+                  "x" : "6.25",
+                  "y" : "26"
+                },
+                {
+                  "x" : "5.5",
+                  "y" : "26"
+                },
+                {
+                  "x" : "5.5",
+                  "y" : "50"
+                },
+                {
+                  "x" : "4.75",
+                  "y" : "50"
+                },
+                {
+                  "x" : "4.75",
+                  "y" : "76"
+                },
+                {
+                  "x" : "4",
+                  "y" : "76"
+                },
+                {
+                  "x" : "4",
+                  "y" : "81"
+                },
+                {
+                  "x" : "2.25",
+                  "y" : "81"
+                },
+                {
+                  "x" : "2.25",
+                  "y" : "86"
+                },
+                {
+                  "x" : "0",
+                  "y" : "86"
+                }
+              ]
+            }
+          }
+        ],
+        "type" : "sketch"
+      },
+      "name" : "Column profile",
+      "suppressed" : false
+    },
+    {
+      "id" : "5FC3D0B5-1AD2-448D-AED7-03694242AA91",
+      "kind" : {
+        "angle" : "360",
+        "axis" : {
+          "type" : "y"
+        },
+        "operation" : "join",
+        "regions" : [
+          {
+            "x" : 2.9947916666666665,
+            "y" : 8.1875
+          }
+        ],
+        "sketch" : "C03402DE-076C-4025-A09C-94336B83C74A",
+        "targets" : [
+          "63E8BD31-B988-4A0A-8E5E-A8D25C9AB0DC"
+        ],
+        "type" : "revolve"
+      },
+      "name" : "Column",
+      "suppressed" : false
+    },
+    {
+      "id" : "F1BEAD52-6C25-42D9-9625-9526CB9B5529",
+      "kind" : {
+        "dimensions" : [
+          "head_ball_d"
+        ],
+        "kind" : "sphere",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "87.3",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+          "63E8BD31-B988-4A0A-8E5E-A8D25C9AB0DC"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Head ball",
+      "suppressed" : false
+    },
+    {
+      "id" : "773D8F9F-1A14-4CE8-BF9A-0FF0E1FC8169",
+      "kind" : {
+        "plane" : {
+          "offset" : "76",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "shapes" : [
+          {
+            "construction" : false,
+            "id" : "F3939E18-E51E-4E53-8885-4638A93CEE7D",
+            "kind" : {
+              "center" : {
+                "x" : "0",
+                "y" : "0"
+              },
+              "diameter" : "13",
+              "type" : "circle"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "B627CEB6-EF5E-481D-AA66-0F6F4F270165",
+            "kind" : {
+              "anchor" : "corner",
+              "angle" : "0",
+              "height" : "5",
+              "position" : {
+                "x" : "5",
+                "y" : "-2.5"
+              },
+              "type" : "rectangle",
+              "width" : "17"
+            }
+          }
+        ],
+        "type" : "sketch"
+      },
+      "name" : "Cross top outline",
+      "suppressed" : false
+    },
+    {
+      "id" : "787AF652-1B86-4AA9-B3B6-C915B32D119E",
+      "kind" : {
+        "distance" : "4.4",
+        "operation" : "newBody",
+        "regions" : [
+          {
+            "x" : 5.71875,
+            "y" : -0.7291666666666827
+          },
+          {
+            "x" : 16.833333333333332,
+            "y" : 0
+          },
+          {
+            "x" : -0.5010919900720046,
+            "y" : -0.8124434261455198
+          }
+        ],
+        "sketch" : "773D8F9F-1A14-4CE8-BF9A-0FF0E1FC8169",
+        "symmetric" : false,
+        "taper" : "0",
+        "targets" : [
+
+        ],
+        "type" : "extrude"
+      },
+      "name" : "Cross top",
+      "suppressed" : false
+    },
+    {
+      "id" : "45A158C8-66BC-42C9-8E9F-1C7215E3F02E",
+      "kind" : {
+        "dimensions" : [
+          "2.8",
+          "4"
+        ],
+        "kind" : "cylinder",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "21.8",
+          "plane" : "yz",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "78.2"
+        },
+        "targets" : [
+          "787AF652-1B86-4AA9-B3B6-C915B32D119E"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Cross top neck",
+      "suppressed" : false
+    },
+    {
+      "id" : "4EFBB68B-8EA0-4029-83FF-F61FCD2EE9BC",
+      "kind" : {
+        "dimensions" : [
+          "ball_d"
+        ],
+        "kind" : "sphere",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "78.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "27",
+          "y" : "0"
+        },
+        "targets" : [
+          "787AF652-1B86-4AA9-B3B6-C915B32D119E"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Cross top ball",
+      "suppressed" : false
+    },
+    {
+      "id" : "5C7C9D13-A830-4297-ACA5-90CC72EC441F",
+      "kind" : {
+        "dimensions" : [
+          "80",
+          "80",
+          "4.4"
+        ],
+        "kind" : "box",
+        "operation" : "intersect",
+        "plane" : {
+          "offset" : "76",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+          "787AF652-1B86-4AA9-B3B6-C915B32D119E"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Cross top flats",
+      "suppressed" : false
+    },
+    {
+      "id" : "226FDF6B-5CD0-4AF6-841C-BEC5F2B056D3",
+      "kind" : {
+        "bodies" : [
+          "787AF652-1B86-4AA9-B3B6-C915B32D119E"
+        ],
+        "layout" : {
+          "angle" : "360",
+          "axis" : {
+            "type" : "z"
+          },
+          "count" : "4",
+          "type" : "circular"
+        },
+        "type" : "pattern"
+      },
+      "name" : "Cross top arms",
+      "suppressed" : false
+    },
+    {
+      "id" : "326102FC-53C5-4CEE-9588-ED418B22204C",
+      "kind" : {
+        "dimensions" : [
+          "8 + 2*bore_clr",
+          "6"
+        ],
+        "kind" : "cylinder",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "75",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+          "787AF652-1B86-4AA9-B3B6-C915B32D119E"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Cross top bore",
+      "suppressed" : false
+    },
+    {
+      "id" : "04A566FF-9753-495D-9C77-93A0A1E13AC9",
+      "kind" : {
+        "plane" : {
+          "offset" : "50",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "shapes" : [
+          {
+            "construction" : false,
+            "id" : "C6FD27D1-8D8A-47DD-A312-A670C424BBDF",
+            "kind" : {
+              "center" : {
+                "x" : "0",
+                "y" : "0"
+              },
+              "diameter" : "14.5",
+              "type" : "circle"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "654D7F2F-ADFE-486E-8327-462CF62E66A3",
+            "kind" : {
+              "anchor" : "corner",
+              "angle" : "0",
+              "height" : "5",
+              "position" : {
+                "x" : "5.5",
+                "y" : "-2.5"
+              },
+              "type" : "rectangle",
+              "width" : "7.5"
+            }
+          }
+        ],
+        "type" : "sketch"
+      },
+      "name" : "Cross mid outline",
+      "suppressed" : false
+    },
+    {
+      "id" : "BA4EEB6E-AE08-4026-B383-5113148EF158",
+      "kind" : {
+        "distance" : "4.4",
+        "operation" : "newBody",
+        "regions" : [
+          {
+            "x" : 6.338541666666667,
+            "y" : -0.937500000000012
+          },
+          {
+            "x" : 9.773608747087541,
+            "y" : 0.1041666666666674
+          },
+          {
+            "x" : -1.100793652446459,
+            "y" : -0.3017883123499958
+          }
+        ],
+        "sketch" : "04A566FF-9753-495D-9C77-93A0A1E13AC9",
+        "symmetric" : false,
+        "taper" : "0",
+        "targets" : [
+
+        ],
+        "type" : "extrude"
+      },
+      "name" : "Cross mid",
+      "suppressed" : false
+    },
+    {
+      "id" : "197A19DE-0D48-49E1-9E43-9C14D21BF90C",
+      "kind" : {
+        "dimensions" : [
+          "2.8",
+          "4"
+        ],
+        "kind" : "cylinder",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "12.8",
+          "plane" : "yz",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "52.2"
+        },
+        "targets" : [
+          "BA4EEB6E-AE08-4026-B383-5113148EF158"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Cross mid neck",
+      "suppressed" : false
+    },
+    {
+      "id" : "1AD0FF2D-BA96-4FC5-8211-26410C1F90C2",
+      "kind" : {
+        "dimensions" : [
+          "ball_d"
+        ],
+        "kind" : "sphere",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "52.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "18",
+          "y" : "0"
+        },
+        "targets" : [
+          "BA4EEB6E-AE08-4026-B383-5113148EF158"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Cross mid ball",
+      "suppressed" : false
+    },
+    {
+      "id" : "4F252ACB-C97F-44DF-9000-CB85F1D003D8",
+      "kind" : {
+        "dimensions" : [
+          "80",
+          "80",
+          "4.4"
+        ],
+        "kind" : "box",
+        "operation" : "intersect",
+        "plane" : {
+          "offset" : "50",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+          "BA4EEB6E-AE08-4026-B383-5113148EF158"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Cross mid flats",
+      "suppressed" : false
+    },
+    {
+      "id" : "731B00CB-C422-400B-8C0F-80E7DC9FD7D7",
+      "kind" : {
+        "bodies" : [
+          "BA4EEB6E-AE08-4026-B383-5113148EF158"
+        ],
+        "layout" : {
+          "angle" : "360",
+          "axis" : {
+            "type" : "z"
+          },
+          "count" : "4",
+          "type" : "circular"
+        },
+        "type" : "pattern"
+      },
+      "name" : "Cross mid arms",
+      "suppressed" : false
+    },
+    {
+      "id" : "A3D50A1F-D0D4-4B16-9B62-4557C61A0C9A",
+      "kind" : {
+        "dimensions" : [
+          "9.5 + 2*bore_clr",
+          "6"
+        ],
+        "kind" : "cylinder",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "49",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+          "BA4EEB6E-AE08-4026-B383-5113148EF158"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Cross mid bore",
+      "suppressed" : false
+    },
+    {
+      "id" : "D2444ABC-66D2-4ABE-8104-0015A96BF1AA",
+      "kind" : {
+        "plane" : {
+          "offset" : "26",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "shapes" : [
+          {
+            "construction" : false,
+            "id" : "64DE55C6-8B66-4590-88F4-B1740F4459FF",
+            "kind" : {
+              "center" : {
+                "x" : "0",
+                "y" : "0"
+              },
+              "diameter" : "16",
+              "type" : "circle"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "89C08ED5-D08F-489D-8E65-3BE1FA72F483",
+            "kind" : {
+              "anchor" : "corner",
+              "angle" : "0",
+              "height" : "5",
+              "position" : {
+                "x" : "6",
+                "y" : "-2.5"
+              },
+              "type" : "rectangle",
+              "width" : "3"
+            }
+          }
+        ],
+        "type" : "sketch"
+      },
+      "name" : "Cross low outline",
+      "suppressed" : false
+    },
+    {
+      "id" : "1B31C4E9-D319-4789-9CE9-E8ED0FD11929",
+      "kind" : {
+        "distance" : "4.4",
+        "operation" : "newBody",
+        "regions" : [
+          {
+            "x" : 6.958333333333333,
+            "y" : -0.9375
+          },
+          {
+            "x" : 8.387212158593586,
+            "y" : -1.7708333333333335
+          },
+          {
+            "x" : -1.1752878414064112,
+            "y" : -0.3326505313066406
+          }
+        ],
+        "sketch" : "D2444ABC-66D2-4ABE-8104-0015A96BF1AA",
+        "symmetric" : false,
+        "taper" : "0",
+        "targets" : [
+
+        ],
+        "type" : "extrude"
+      },
+      "name" : "Cross low",
+      "suppressed" : false
+    },
+    {
+      "id" : "A7DF38A8-F149-46E6-8CF5-79E06852E4DA",
+      "kind" : {
+        "dimensions" : [
+          "2.8",
+          "4"
+        ],
+        "kind" : "cylinder",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "8.8",
+          "plane" : "yz",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "28.2"
+        },
+        "targets" : [
+          "1B31C4E9-D319-4789-9CE9-E8ED0FD11929"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Cross low neck",
+      "suppressed" : false
+    },
+    {
+      "id" : "45527EAB-67C8-464F-AADF-A0CA4CD3A084",
+      "kind" : {
+        "dimensions" : [
+          "ball_d"
+        ],
+        "kind" : "sphere",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "28.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "14",
+          "y" : "0"
+        },
+        "targets" : [
+          "1B31C4E9-D319-4789-9CE9-E8ED0FD11929"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Cross low ball",
+      "suppressed" : false
+    },
+    {
+      "id" : "A828A1AE-2AE0-4A58-BD9C-0CDFFEBDF4A5",
+      "kind" : {
+        "dimensions" : [
+          "80",
+          "80",
+          "4.4"
+        ],
+        "kind" : "box",
+        "operation" : "intersect",
+        "plane" : {
+          "offset" : "26",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+          "1B31C4E9-D319-4789-9CE9-E8ED0FD11929"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Cross low flats",
+      "suppressed" : false
+    },
+    {
+      "id" : "1D161DC1-6A09-4C5C-947C-AA57EB986BD1",
+      "kind" : {
+        "bodies" : [
+          "1B31C4E9-D319-4789-9CE9-E8ED0FD11929"
+        ],
+        "layout" : {
+          "angle" : "360",
+          "axis" : {
+            "type" : "z"
+          },
+          "count" : "4",
+          "type" : "circular"
+        },
+        "type" : "pattern"
+      },
+      "name" : "Cross low arms",
+      "suppressed" : false
+    },
+    {
+      "id" : "BB3DCC6D-3306-4B8E-BB00-595581505351",
+      "kind" : {
+        "dimensions" : [
+          "11 + 2*bore_clr",
+          "6"
+        ],
+        "kind" : "cylinder",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "25",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+          "1B31C4E9-D319-4789-9CE9-E8ED0FD11929"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Cross low bore",
+      "suppressed" : false
+    },
+    {
+      "id" : "1ACB1CFD-8346-462A-8BF0-DEE77F63A80B",
+      "kind" : {
+        "dimensions" : [
+          "8",
+          "8",
+          "32"
+        ],
+        "kind" : "box",
+        "operation" : "newBody",
+        "plane" : {
+          "offset" : "68.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "27 - socket_depth + 4",
+          "y" : "0"
+        },
+        "targets" : [
+
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Rod top",
+      "suppressed" : false
+    },
+    {
+      "id" : "493E62C1-49DC-472F-99CB-9EE7DFF59AED",
+      "kind" : {
+        "dimensions" : [
+          "ball_d + 2*socket_clr"
+        ],
+        "kind" : "sphere",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "78.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "27",
+          "y" : "0"
+        },
+        "targets" : [
+          "1ACB1CFD-8346-462A-8BF0-DEE77F63A80B"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Rod top socket",
+      "suppressed" : false
+    },
+    {
+      "id" : "D43B3F09-9E54-42E3-8B97-B3E1C8C56CD4",
+      "kind" : {
+        "dimensions" : [
+          "6.5",
+          "slit_w",
+          "15.5"
+        ],
+        "kind" : "box",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "67.7",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "27 - socket_depth + 2.75",
+          "y" : "0"
+        },
+        "targets" : [
+          "1ACB1CFD-8346-462A-8BF0-DEE77F63A80B"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Rod top slit",
+      "suppressed" : false
+    },
+    {
+      "id" : "3643B0BB-9840-4EC3-8A5E-52A69D821321",
+      "kind" : {
+        "bodies" : [
+          "1ACB1CFD-8346-462A-8BF0-DEE77F63A80B"
+        ],
+        "layout" : {
+          "angle" : "360",
+          "axis" : {
+            "type" : "z"
+          },
+          "count" : "4",
+          "type" : "circular"
+        },
+        "type" : "pattern"
+      },
+      "name" : "Rods top x4",
+      "suppressed" : false
+    },
+    {
+      "id" : "05EE3048-38BA-4BE2-B39B-B781F28384FE",
+      "kind" : {
+        "dimensions" : [
+          "8",
+          "8",
+          "32"
+        ],
+        "kind" : "box",
+        "operation" : "newBody",
+        "plane" : {
+          "offset" : "30.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "18 - socket_depth + 4",
+          "y" : "0"
+        },
+        "targets" : [
+
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Rod mid",
+      "suppressed" : false
+    },
+    {
+      "id" : "BAB6264F-659C-4D37-ADC7-3086138AD579",
+      "kind" : {
+        "dimensions" : [
+          "ball_d + 2*socket_clr"
+        ],
+        "kind" : "sphere",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "52.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "18",
+          "y" : "0"
+        },
+        "targets" : [
+          "05EE3048-38BA-4BE2-B39B-B781F28384FE"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Rod mid socket",
+      "suppressed" : false
+    },
+    {
+      "id" : "DE2A2E62-891B-460A-A97A-01F91A066D09",
+      "kind" : {
+        "dimensions" : [
+          "6.5",
+          "slit_w",
+          "15.5"
+        ],
+        "kind" : "box",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "47.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "18 - socket_depth + 2.75",
+          "y" : "0"
+        },
+        "targets" : [
+          "05EE3048-38BA-4BE2-B39B-B781F28384FE"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Rod mid slit",
+      "suppressed" : false
+    },
+    {
+      "id" : "9B10CE4D-DAE6-4A4A-BCDD-A1C2C6969B17",
+      "kind" : {
+        "bodies" : [
+          "05EE3048-38BA-4BE2-B39B-B781F28384FE"
+        ],
+        "layout" : {
+          "angle" : "360",
+          "axis" : {
+            "type" : "z"
+          },
+          "count" : "4",
+          "type" : "circular"
+        },
+        "type" : "pattern"
+      },
+      "name" : "Rods mid x4",
+      "suppressed" : false
+    },
+    {
+      "id" : "1BEF2CC9-A655-4911-8676-241A56875CD7",
+      "kind" : {
+        "dimensions" : [
+          "8",
+          "8",
+          "32"
+        ],
+        "kind" : "box",
+        "operation" : "newBody",
+        "plane" : {
+          "offset" : "6.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "14 - socket_depth + 4",
+          "y" : "0"
+        },
+        "targets" : [
+
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Rod low",
+      "suppressed" : false
+    },
+    {
+      "id" : "2A3D60ED-D3BF-43AA-8AD2-A6B59ECD9916",
+      "kind" : {
+        "dimensions" : [
+          "ball_d + 2*socket_clr"
+        ],
+        "kind" : "sphere",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "28.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "14",
+          "y" : "0"
+        },
+        "targets" : [
+          "1BEF2CC9-A655-4911-8676-241A56875CD7"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Rod low socket",
+      "suppressed" : false
+    },
+    {
+      "id" : "678F0872-4DDA-427F-97E0-47025BBC8519",
+      "kind" : {
+        "dimensions" : [
+          "6.5",
+          "slit_w",
+          "15.5"
+        ],
+        "kind" : "box",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "23.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "14 - socket_depth + 2.75",
+          "y" : "0"
+        },
+        "targets" : [
+          "1BEF2CC9-A655-4911-8676-241A56875CD7"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Rod low slit",
+      "suppressed" : false
+    },
+    {
+      "id" : "794B85A2-31DB-40BE-A60C-09D61EA88CBB",
+      "kind" : {
+        "bodies" : [
+          "1BEF2CC9-A655-4911-8676-241A56875CD7"
+        ],
+        "layout" : {
+          "angle" : "360",
+          "axis" : {
+            "type" : "z"
+          },
+          "count" : "4",
+          "type" : "circular"
+        },
+        "type" : "pattern"
+      },
+      "name" : "Rods low x4",
+      "suppressed" : false
+    },
+    {
+      "id" : "4E346C82-DD7D-4437-8CFF-0594BB7777B3",
+      "kind" : {
+        "bodies" : [
+          "787AF652-1B86-4AA9-B3B6-C915B32D119E",
+          "1ACB1CFD-8346-462A-8BF0-DEE77F63A80B",
+          "1B31C4E9-D319-4789-9CE9-E8ED0FD11929",
+          "1BEF2CC9-A655-4911-8676-241A56875CD7"
+        ],
+        "rotationAngle" : "45",
+        "rotationAxis" : {
+          "type" : "z"
+        },
+        "rotationCenter" : {
+          "x" : "0",
+          "y" : "0",
+          "z" : "0"
+        },
+        "translation" : {
+          "x" : "0",
+          "y" : "0",
+          "z" : "0"
+        },
+        "type" : "move"
+      },
+      "name" : "Turn top and low 45",
+      "suppressed" : false
+    },
+    {
+      "id" : "E2B484DC-1C07-4D0F-A9EF-8827E5C8AA4B",
+      "kind" : {
+        "dimensions" : [
+          "32",
+          "32",
+          "32"
+        ],
+        "kind" : "box",
+        "operation" : "newBody",
+        "plane" : {
+          "offset" : "85.5",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Head",
+      "suppressed" : false
+    },
+    {
+      "id" : "2CBFB431-00DE-42C0-860B-9F0BDE8CB52D",
+      "kind" : {
+        "dimensions" : [
+          "head_ball_d + 2*head_socket_clr"
+        ],
+        "kind" : "sphere",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "85.5 + head_socket_depth",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+          "E2B484DC-1C07-4D0F-A9EF-8827E5C8AA4B"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Head socket",
+      "suppressed" : false
+    },
+    {
+      "id" : "0EA69562-9D5E-4EC7-8714-89D10BD41133",
+      "kind" : {
+        "plane" : {
+          "offset" : "85.5",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "shapes" : [
+          {
+            "construction" : false,
+            "id" : "4F31F033-43CB-4BF4-BD47-CC868C05BBBD",
+            "kind" : {
+              "center" : {
+                "x" : "0",
+                "y" : "0"
+              },
+              "diameter" : "11",
+              "type" : "circle"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "E6448663-C7DF-4049-B54D-93C22F8421DB",
+            "kind" : {
+              "center" : {
+                "x" : "0",
+                "y" : "0"
+              },
+              "diameter" : "14",
+              "type" : "circle"
+            }
+          }
+        ],
+        "type" : "sketch"
+      },
+      "name" : "Head collar ring",
+      "suppressed" : false
+    },
+    {
+      "id" : "C2F3BE76-69D3-48CF-A723-FDD44F1BF66F",
+      "kind" : {
+        "distance" : "7",
+        "operation" : "cut",
+        "regions" : [
+          {
+            "x" : -3.7916666666666665,
+            "y" : 4.944468827690019
+          }
+        ],
+        "sketch" : "0EA69562-9D5E-4EC7-8714-89D10BD41133",
+        "symmetric" : false,
+        "taper" : "0",
+        "targets" : [
+          "E2B484DC-1C07-4D0F-A9EF-8827E5C8AA4B"
+        ],
+        "type" : "extrude"
+      },
+      "name" : "Head collar groove",
+      "suppressed" : false
+    },
+    {
+      "id" : "B2DB5A45-A261-46D4-91D5-40A9F3765464",
+      "kind" : {
+        "dimensions" : [
+          "12",
+          "slit_w",
+          "6"
+        ],
+        "kind" : "box",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "85",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+          "E2B484DC-1C07-4D0F-A9EF-8827E5C8AA4B"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Head collar slit x",
+      "suppressed" : false
+    },
+    {
+      "id" : "A9BDD71A-9AA2-46E2-8603-434FA2A299B3",
+      "kind" : {
+        "dimensions" : [
+          "slit_w",
+          "12",
+          "6"
+        ],
+        "kind" : "box",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "85",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+          "E2B484DC-1C07-4D0F-A9EF-8827E5C8AA4B"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Head collar slit y",
+      "suppressed" : false
+    },
+    {
+      "id" : "50C06196-209E-4340-8AFC-D311D5BF071C",
+      "kind" : {
+        "dimensions" : [
+          "8 + 2*eye_clr",
+          "3.5",
+          "4 + 2*eye_clr"
+        ],
+        "kind" : "box",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "105.5 - eye_clr",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "-8",
+          "y" : "-14.75"
+        },
+        "targets" : [
+          "E2B484DC-1C07-4D0F-A9EF-8827E5C8AA4B"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Eye pocket left",
+      "suppressed" : false
+    },
+    {
+      "id" : "B636E30E-3A12-41D8-B388-DCE19912630B",
+      "kind" : {
+        "dimensions" : [
+          "8 + 2*eye_clr",
+          "3.5",
+          "4 + 2*eye_clr"
+        ],
+        "kind" : "box",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "105.5 - eye_clr",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "8",
+          "y" : "-14.75"
+        },
+        "targets" : [
+          "E2B484DC-1C07-4D0F-A9EF-8827E5C8AA4B"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Eye pocket right",
+      "suppressed" : false
+    },
+    {
+      "id" : "1F8485FC-5C09-402E-BAB3-59690715E352",
+      "kind" : {
+        "dimensions" : [
+          "4",
+          "3",
+          "4"
+        ],
+        "kind" : "box",
+        "operation" : "newBody",
+        "plane" : {
+          "offset" : "105.5",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "-10",
+          "y" : "-14.5"
+        },
+        "targets" : [
+
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Eyes",
+      "suppressed" : false
+    },
+    {
+      "id" : "14440A05-D2A9-481D-B35C-F4C70A192786",
+      "kind" : {
+        "dimensions" : [
+          "4",
+          "3",
+          "4"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "105.5",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "10",
+          "y" : "-14.5"
+        },
+        "targets" : [
+          "1F8485FC-5C09-402E-BAB3-59690715E352"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Eye right",
+      "suppressed" : false
+    },
+    {
+      "id" : "E1CC45AF-EAEB-4AE2-878A-56517F29AF18",
+      "kind" : {
+        "dimensions" : [
+          "4",
+          "3",
+          "4"
+        ],
+        "kind" : "box",
+        "operation" : "newBody",
+        "plane" : {
+          "offset" : "105.5",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "-6",
+          "y" : "-14.5"
+        },
+        "targets" : [
+
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Pupils",
+      "suppressed" : false
+    },
+    {
+      "id" : "3EF14C81-7BCD-4026-8520-8E533115B94C",
+      "kind" : {
+        "dimensions" : [
+          "4",
+          "3",
+          "4"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "105.5",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "6",
+          "y" : "-14.5"
+        },
+        "targets" : [
+          "E1CC45AF-EAEB-4AE2-878A-56517F29AF18"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Pupil right",
+      "suppressed" : false
+    },
+    {
+      "id" : "9CF55F82-4D3C-4641-A026-CA4EAF54334B",
+      "kind" : {
+        "plane" : {
+          "offset" : "16",
+          "plane" : "xz",
+          "type" : "standard"
+        },
+        "shapes" : [
+          {
+            "construction" : false,
+            "id" : "F40EA157-783E-44C9-83C6-0544A6B59058",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "-16",
+                  "y" : "85.5"
+                },
+                {
+                  "x" : "16",
+                  "y" : "85.5"
+                },
+                {
+                  "x" : "16",
+                  "y" : "97.5"
+                },
+                {
+                  "x" : "12",
+                  "y" : "97.5"
+                },
+                {
+                  "x" : "12",
+                  "y" : "101.5"
+                },
+                {
+                  "x" : "8",
+                  "y" : "101.5"
+                },
+                {
+                  "x" : "8",
+                  "y" : "95.5"
+                },
+                {
+                  "x" : "4",
+                  "y" : "95.5"
+                },
+                {
+                  "x" : "4",
+                  "y" : "97.5"
+                },
+                {
+                  "x" : "0",
+                  "y" : "97.5"
+                },
+                {
+                  "x" : "0",
+                  "y" : "95.5"
+                },
+                {
+                  "x" : "-4",
+                  "y" : "95.5"
+                },
+                {
+                  "x" : "-4",
+                  "y" : "101.5"
+                },
+                {
+                  "x" : "-8",
+                  "y" : "101.5"
+                },
+                {
+                  "x" : "-8",
+                  "y" : "95.5"
+                },
+                {
+                  "x" : "-12",
+                  "y" : "95.5"
+                },
+                {
+                  "x" : "-12",
+                  "y" : "97.5"
+                },
+                {
+                  "x" : "-16",
+                  "y" : "97.5"
+                }
+              ]
+            }
+          }
+        ],
+        "type" : "sketch"
+      },
+      "name" : "Fire outline",
+      "suppressed" : false
+    },
+    {
+      "id" : "9961E028-57F1-4641-B335-3A66A0E476A5",
+      "kind" : {
+        "plane" : {
+          "offset" : "17",
+          "plane" : "xz",
+          "type" : "standard"
+        },
+        "shapes" : [
+          {
+            "construction" : false,
+            "id" : "1CA9CFC9-75FD-41B0-AEFE-639BEC9A0DF9",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "-17",
+                  "y" : "84"
+                },
+                {
+                  "x" : "17",
+                  "y" : "84"
+                },
+                {
+                  "x" : "17",
+                  "y" : "97.5 + fire_clr"
+                },
+                {
+                  "x" : "12 + fire_clr",
+                  "y" : "97.5 + fire_clr"
+                },
+                {
+                  "x" : "12 + fire_clr",
+                  "y" : "101.5 + fire_clr"
+                },
+                {
+                  "x" : "8 - fire_clr",
+                  "y" : "101.5 + fire_clr"
+                },
+                {
+                  "x" : "8 - fire_clr",
+                  "y" : "95.5 + fire_clr"
+                },
+                {
+                  "x" : "4 + fire_clr",
+                  "y" : "95.5 + fire_clr"
+                },
+                {
+                  "x" : "4 + fire_clr",
+                  "y" : "97.5 + fire_clr"
+                },
+                {
+                  "x" : "-fire_clr",
+                  "y" : "97.5 + fire_clr"
+                },
+                {
+                  "x" : "-fire_clr",
+                  "y" : "95.5 + fire_clr"
+                },
+                {
+                  "x" : "-4 + fire_clr",
+                  "y" : "95.5 + fire_clr"
+                },
+                {
+                  "x" : "-4 + fire_clr",
+                  "y" : "101.5 + fire_clr"
+                },
+                {
+                  "x" : "-8 - fire_clr",
+                  "y" : "101.5 + fire_clr"
+                },
+                {
+                  "x" : "-8 - fire_clr",
+                  "y" : "95.5 + fire_clr"
+                },
+                {
+                  "x" : "-12 + fire_clr",
+                  "y" : "95.5 + fire_clr"
+                },
+                {
+                  "x" : "-12 + fire_clr",
+                  "y" : "97.5 + fire_clr"
+                },
+                {
+                  "x" : "-17",
+                  "y" : "97.5 + fire_clr"
+                }
+              ]
+            }
+          }
+        ],
+        "type" : "sketch"
+      },
+      "name" : "Fire seat outline",
+      "suppressed" : false
+    },
+    {
+      "id" : "55C176CA-627B-4FAE-A729-65553A34572F",
+      "kind" : {
+        "plane" : {
+          "offset" : "4",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "shapes" : [
+          {
+            "construction" : false,
+            "id" : "7BE79368-34CB-4E47-92A1-48E12BECC70F",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "3.95",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "4.85",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "4.85",
+                  "y" : "-27.45"
+                },
+                {
+                  "x" : "5.55",
+                  "y" : "-27.45"
+                },
+                {
+                  "x" : "5.55",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "6.45",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "6.45",
+                  "y" : "-25.75"
+                },
+                {
+                  "x" : "5.65",
+                  "y" : "-25.75"
+                },
+                {
+                  "x" : "5.65",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "4.75",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "4.75",
+                  "y" : "-25.75"
+                },
+                {
+                  "x" : "3.95",
+                  "y" : "-25.75"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "68719514-F99A-446D-AF6F-B0EDDFD6DE5D",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "9.65",
+                  "y" : "-27.35"
+                },
+                {
+                  "x" : "8.85",
+                  "y" : "-27.35"
+                },
+                {
+                  "x" : "8.85",
+                  "y" : "-26.65"
+                },
+                {
+                  "x" : "9.65",
+                  "y" : "-26.65"
+                },
+                {
+                  "x" : "9.65",
+                  "y" : "-25.75"
+                },
+                {
+                  "x" : "8.85",
+                  "y" : "-25.75"
+                },
+                {
+                  "x" : "8.85",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "7.15",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "7.15",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "8.05",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "8.05",
+                  "y" : "-27.45"
+                },
+                {
+                  "x" : "8.75",
+                  "y" : "-27.45"
+                },
+                {
+                  "x" : "8.75",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "9.65",
+                  "y" : "-29.05"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "BFCC0C9A-8C2F-497C-A06F-889A2C8DC8EC",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "-11.25",
+                  "y" : "-28.15"
+                },
+                {
+                  "x" : "-11.95",
+                  "y" : "-28.15"
+                },
+                {
+                  "x" : "-11.95",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "-12.85",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "-12.85",
+                  "y" : "-28.25"
+                },
+                {
+                  "x" : "-12.05",
+                  "y" : "-28.25"
+                },
+                {
+                  "x" : "-12.05",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "-11.15",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "-11.15",
+                  "y" : "-28.25"
+                },
+                {
+                  "x" : "-10.35",
+                  "y" : "-28.25"
+                },
+                {
+                  "x" : "-10.35",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "-11.25",
+                  "y" : "-24.95"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "78BF526F-4B5A-4B3E-A870-FF72597D8D75",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "-9.65",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "-8.75",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "-8.75",
+                  "y" : "-27.45"
+                },
+                {
+                  "x" : "-8.05",
+                  "y" : "-27.45"
+                },
+                {
+                  "x" : "-8.05",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "-7.15",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "-7.15",
+                  "y" : "-25.75"
+                },
+                {
+                  "x" : "-7.95",
+                  "y" : "-25.75"
+                },
+                {
+                  "x" : "-7.95",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "-8.85",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "-8.85",
+                  "y" : "-25.75"
+                },
+                {
+                  "x" : "-9.65",
+                  "y" : "-25.75"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "55D6F07D-7A8F-4E66-8F7B-491A7AB1A2CB",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "23.15",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "24.05",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "24.05",
+                  "y" : "-21.45"
+                },
+                {
+                  "x" : "24.75",
+                  "y" : "-21.45"
+                },
+                {
+                  "x" : "24.75",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "25.65",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "25.65",
+                  "y" : "-19.75"
+                },
+                {
+                  "x" : "24.85",
+                  "y" : "-19.75"
+                },
+                {
+                  "x" : "24.85",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "23.95",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "23.95",
+                  "y" : "-19.75"
+                },
+                {
+                  "x" : "23.15",
+                  "y" : "-19.75"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "10DF773C-A31A-4D31-B4CC-C6C6450F59BC",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "-4.75",
+                  "y" : "-22.25"
+                },
+                {
+                  "x" : "-4.75",
+                  "y" : "-21.35"
+                },
+                {
+                  "x" : "-5.55",
+                  "y" : "-21.35"
+                },
+                {
+                  "x" : "-5.55",
+                  "y" : "-20.65"
+                },
+                {
+                  "x" : "-4.75",
+                  "y" : "-20.65"
+                },
+                {
+                  "x" : "-4.75",
+                  "y" : "-19.75"
+                },
+                {
+                  "x" : "-5.55",
+                  "y" : "-19.75"
+                },
+                {
+                  "x" : "-5.55",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "-7.25",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "-7.25",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "-5.55",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "-5.55",
+                  "y" : "-22.25"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "2A574436-6922-4DD7-A180-D28678EE769B",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "12.85",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "11.95",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "11.95",
+                  "y" : "-26.55"
+                },
+                {
+                  "x" : "11.25",
+                  "y" : "-26.55"
+                },
+                {
+                  "x" : "11.25",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "10.35",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "10.35",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "11.25",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "11.25",
+                  "y" : "-27.45"
+                },
+                {
+                  "x" : "11.95",
+                  "y" : "-27.45"
+                },
+                {
+                  "x" : "11.95",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "12.85",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "12.85",
+                  "y" : "-27.35"
+                },
+                {
+                  "x" : "12.05",
+                  "y" : "-27.35"
+                },
+                {
+                  "x" : "12.05",
+                  "y" : "-26.65"
+                },
+                {
+                  "x" : "12.85",
+                  "y" : "-26.65"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "82702AAC-7326-4D08-8F3A-991940E1EA03",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "-23.95",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "-26.45",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "-26.45",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "-23.95",
+                  "y" : "-23.05"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "6B7C5B99-9C59-4B3C-8CD4-C3A7177B34FA",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "-15.25",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "-15.25",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "-13.55",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "-13.55",
+                  "y" : "-22.25"
+                },
+                {
+                  "x" : "-12.75",
+                  "y" : "-22.25"
+                },
+                {
+                  "x" : "-12.75",
+                  "y" : "-19.75"
+                },
+                {
+                  "x" : "-13.55",
+                  "y" : "-19.75"
+                },
+                {
+                  "x" : "-13.55",
+                  "y" : "-18.95"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "DE3F09CD-87A4-4D97-BBA6-A9AB063F6CB7",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "-9.55",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "-12.05",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "-12.05",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "-9.55",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "-9.55",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "-11.15",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "-11.15",
+                  "y" : "-21.45"
+                },
+                {
+                  "x" : "-10.35",
+                  "y" : "-21.45"
+                },
+                {
+                  "x" : "-10.35",
+                  "y" : "-20.55"
+                },
+                {
+                  "x" : "-11.15",
+                  "y" : "-20.55"
+                },
+                {
+                  "x" : "-11.15",
+                  "y" : "-19.85"
+                },
+                {
+                  "x" : "-9.55",
+                  "y" : "-19.85"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "880E0030-3CCF-4938-8936-F16EC07E2884",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "-29.65",
+                  "y" : "-22.25"
+                },
+                {
+                  "x" : "-28.85",
+                  "y" : "-22.25"
+                },
+                {
+                  "x" : "-28.85",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "-27.95",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "-27.95",
+                  "y" : "-22.25"
+                },
+                {
+                  "x" : "-27.15",
+                  "y" : "-22.25"
+                },
+                {
+                  "x" : "-27.15",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "-28.05",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "-28.05",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "-28.75",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "-28.75",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "-29.65",
+                  "y" : "-18.95"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "093D5077-754A-42ED-A5C5-2714B6831115",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "12.85",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "11.95",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "11.95",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "11.25",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "11.25",
+                  "y" : "-21.35"
+                },
+                {
+                  "x" : "10.35",
+                  "y" : "-21.35"
+                },
+                {
+                  "x" : "10.35",
+                  "y" : "-22.25"
+                },
+                {
+                  "x" : "11.15",
+                  "y" : "-22.25"
+                },
+                {
+                  "x" : "11.15",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "12.05",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "12.05",
+                  "y" : "-22.25"
+                },
+                {
+                  "x" : "12.85",
+                  "y" : "-22.25"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "6012D12C-2E1C-42AD-9457-E95451008A30",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "18.35",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "17.65",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "17.65",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "16.75",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "16.75",
+                  "y" : "-22.25"
+                },
+                {
+                  "x" : "17.55",
+                  "y" : "-22.25"
+                },
+                {
+                  "x" : "17.55",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "18.45",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "18.45",
+                  "y" : "-22.25"
+                },
+                {
+                  "x" : "19.25",
+                  "y" : "-22.25"
+                },
+                {
+                  "x" : "19.25",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "18.35",
+                  "y" : "-18.95"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "572C6F95-DF3D-4C1D-9248-512ED9848FC8",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "1.55",
+                  "y" : "-25.75"
+                },
+                {
+                  "x" : "1.55",
+                  "y" : "-26.55"
+                },
+                {
+                  "x" : "0.85",
+                  "y" : "-26.55"
+                },
+                {
+                  "x" : "0.85",
+                  "y" : "-25.75"
+                },
+                {
+                  "x" : "0.05",
+                  "y" : "-25.75"
+                },
+                {
+                  "x" : "0.05",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "-0.85",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "-0.85",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "0.05",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "0.05",
+                  "y" : "-26.65"
+                },
+                {
+                  "x" : "0.75",
+                  "y" : "-26.65"
+                },
+                {
+                  "x" : "0.75",
+                  "y" : "-27.45"
+                },
+                {
+                  "x" : "1.65",
+                  "y" : "-27.45"
+                },
+                {
+                  "x" : "1.65",
+                  "y" : "-26.65"
+                },
+                {
+                  "x" : "2.35",
+                  "y" : "-26.65"
+                },
+                {
+                  "x" : "2.35",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "3.25",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "3.25",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "2.35",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "2.35",
+                  "y" : "-25.75"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "D20A837C-2E43-4422-B8C5-CF7B7DBBC345",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "19.95",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "19.95",
+                  "y" : "-19.85"
+                },
+                {
+                  "x" : "20.75",
+                  "y" : "-19.85"
+                },
+                {
+                  "x" : "20.75",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "19.95",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "19.95",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "22.45",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "22.45",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "21.65",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "21.65",
+                  "y" : "-19.85"
+                },
+                {
+                  "x" : "22.45",
+                  "y" : "-19.85"
+                },
+                {
+                  "x" : "22.45",
+                  "y" : "-18.95"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "D9861191-7991-4662-A209-499CC406A091",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "3.15",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "4.05",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "4.05",
+                  "y" : "-19.85"
+                },
+                {
+                  "x" : "4.85",
+                  "y" : "-19.85"
+                },
+                {
+                  "x" : "4.85",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "2.35",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "2.35",
+                  "y" : "-19.85"
+                },
+                {
+                  "x" : "3.15",
+                  "y" : "-19.85"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "F2D9308F-2E9A-4107-BAD1-0A8C6FE88A28",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "-20.05",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "-19.15",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "-19.15",
+                  "y" : "-21.45"
+                },
+                {
+                  "x" : "-18.45",
+                  "y" : "-21.45"
+                },
+                {
+                  "x" : "-18.45",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "-17.55",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "-17.55",
+                  "y" : "-21.35"
+                },
+                {
+                  "x" : "-18.35",
+                  "y" : "-21.35"
+                },
+                {
+                  "x" : "-18.35",
+                  "y" : "-20.65"
+                },
+                {
+                  "x" : "-17.55",
+                  "y" : "-20.65"
+                },
+                {
+                  "x" : "-17.55",
+                  "y" : "-19.75"
+                },
+                {
+                  "x" : "-18.35",
+                  "y" : "-19.75"
+                },
+                {
+                  "x" : "-18.35",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "-20.05",
+                  "y" : "-18.95"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "A21D25F3-5248-4B07-A395-A852445B7453",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "-6.45",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "-5.55",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "-5.55",
+                  "y" : "-26.65"
+                },
+                {
+                  "x" : "-4.85",
+                  "y" : "-26.65"
+                },
+                {
+                  "x" : "-4.85",
+                  "y" : "-27.45"
+                },
+                {
+                  "x" : "-4.05",
+                  "y" : "-27.45"
+                },
+                {
+                  "x" : "-4.05",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "-3.15",
+                  "y" : "-29.05"
+                },
+                {
+                  "x" : "-3.15",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "-4.05",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "-4.05",
+                  "y" : "-26.55"
+                },
+                {
+                  "x" : "-4.75",
+                  "y" : "-26.55"
+                },
+                {
+                  "x" : "-4.75",
+                  "y" : "-25.75"
+                },
+                {
+                  "x" : "-5.55",
+                  "y" : "-25.75"
+                },
+                {
+                  "x" : "-5.55",
+                  "y" : "-24.95"
+                },
+                {
+                  "x" : "-6.45",
+                  "y" : "-24.95"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "2F56F217-06CE-46E6-A443-CAF90C9D673F",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "16.05",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "16.05",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "14.45",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "14.45",
+                  "y" : "-21.45"
+                },
+                {
+                  "x" : "15.25",
+                  "y" : "-21.45"
+                },
+                {
+                  "x" : "15.25",
+                  "y" : "-20.55"
+                },
+                {
+                  "x" : "14.45",
+                  "y" : "-20.55"
+                },
+                {
+                  "x" : "14.45",
+                  "y" : "-19.85"
+                },
+                {
+                  "x" : "16.05",
+                  "y" : "-19.85"
+                },
+                {
+                  "x" : "16.05",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "13.55",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "13.55",
+                  "y" : "-23.05"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "E4AFA268-F2E6-4EAD-9DA2-D1328DD95162",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "28.75",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "29.65",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "29.65",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "28.75",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "28.75",
+                  "y" : "-20.55"
+                },
+                {
+                  "x" : "28.05",
+                  "y" : "-20.55"
+                },
+                {
+                  "x" : "28.05",
+                  "y" : "-19.75"
+                },
+                {
+                  "x" : "27.25",
+                  "y" : "-19.75"
+                },
+                {
+                  "x" : "27.25",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "26.35",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "26.35",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "27.25",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "27.25",
+                  "y" : "-20.65"
+                },
+                {
+                  "x" : "27.95",
+                  "y" : "-20.65"
+                },
+                {
+                  "x" : "27.95",
+                  "y" : "-21.45"
+                },
+                {
+                  "x" : "28.75",
+                  "y" : "-21.45"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "52CAD7B1-8B83-413D-8D78-AA8FA56B1335",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "-0.05",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "-0.05",
+                  "y" : "-19.75"
+                },
+                {
+                  "x" : "-0.85",
+                  "y" : "-19.75"
+                },
+                {
+                  "x" : "-0.85",
+                  "y" : "-20.65"
+                },
+                {
+                  "x" : "-0.05",
+                  "y" : "-20.65"
+                },
+                {
+                  "x" : "-0.05",
+                  "y" : "-21.45"
+                },
+                {
+                  "x" : "0.75",
+                  "y" : "-21.45"
+                },
+                {
+                  "x" : "0.75",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "-0.85",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "-0.85",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "0.85",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "0.85",
+                  "y" : "-22.25"
+                },
+                {
+                  "x" : "1.65",
+                  "y" : "-22.25"
+                },
+                {
+                  "x" : "1.65",
+                  "y" : "-21.35"
+                },
+                {
+                  "x" : "0.85",
+                  "y" : "-21.35"
+                },
+                {
+                  "x" : "0.85",
+                  "y" : "-20.55"
+                },
+                {
+                  "x" : "0.05",
+                  "y" : "-20.55"
+                },
+                {
+                  "x" : "0.05",
+                  "y" : "-19.85"
+                },
+                {
+                  "x" : "1.65",
+                  "y" : "-19.85"
+                },
+                {
+                  "x" : "1.65",
+                  "y" : "-18.95"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "48B936AF-8302-4545-A2AD-E96D73E47D07",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "-1.55",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "-4.05",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "-4.05",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "-1.55",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "-1.55",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "-3.15",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "-3.15",
+                  "y" : "-21.45"
+                },
+                {
+                  "x" : "-2.35",
+                  "y" : "-21.45"
+                },
+                {
+                  "x" : "-2.35",
+                  "y" : "-20.55"
+                },
+                {
+                  "x" : "-3.15",
+                  "y" : "-20.55"
+                },
+                {
+                  "x" : "-3.15",
+                  "y" : "-19.85"
+                },
+                {
+                  "x" : "-1.55",
+                  "y" : "-19.85"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "C1CA09E2-4849-4EF0-90A9-8A0ED3DC5241",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "6.45",
+                  "y" : "-22.15"
+                },
+                {
+                  "x" : "6.45",
+                  "y" : "-21.45"
+                },
+                {
+                  "x" : "7.25",
+                  "y" : "-21.45"
+                },
+                {
+                  "x" : "7.25",
+                  "y" : "-20.55"
+                },
+                {
+                  "x" : "6.45",
+                  "y" : "-20.55"
+                },
+                {
+                  "x" : "6.45",
+                  "y" : "-19.85"
+                },
+                {
+                  "x" : "8.05",
+                  "y" : "-19.85"
+                },
+                {
+                  "x" : "8.05",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "5.55",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "5.55",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "8.05",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "8.05",
+                  "y" : "-22.15"
+                }
+              ]
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "E0EE0658-2479-4A93-A348-1622CEE488B5",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "-23.25",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "-20.75",
+                  "y" : "-23.05"
+                },
+                {
+                  "x" : "-20.75",
+                  "y" : "-18.95"
+                },
+                {
+                  "x" : "-23.25",
+                  "y" : "-18.95"
+                }
+              ]
+            }
+          }
+        ],
+        "type" : "sketch"
+      },
+      "name" : "Text",
+      "suppressed" : false
+    },
+    {
+      "id" : "8FDE6DCD-CAF1-40A9-B9B0-82401F5D98EF",
+      "kind" : {
+        "distance" : "-text_depth",
+        "operation" : "cut",
+        "regions" : [
+          {
+            "x" : -29.21666666666667,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : -27.616666666666667,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : -28.416666666666668,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : -29.21666666666667,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : -29.21666666666667,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : -29.21666666666667,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : -27.616666666666667,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : -27.616666666666667,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : -27.616666666666667,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : -25.95,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : -26.016666666666666,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : -25.216666666666665,
+            "y" : -21.75
+          },
+          {
+            "x" : -26.016666666666666,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : -24.416666666666668,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : -26.016666666666666,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : -24.416666666666668,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : -25.95,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : -24.416666666666668,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : -22.75,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : -22.816666666666666,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : -22.016666666666666,
+            "y" : -21.75
+          },
+          {
+            "x" : -22.816666666666666,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : -21.21666666666667,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : -22.816666666666666,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : -21.21666666666667,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : -22.75,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : -21.21666666666667,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : -19.566666666666666,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : -18.016666666666666,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : -19.616666666666667,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : -18.816666666666666,
+            "y" : -20.183333333333334
+          },
+          {
+            "x" : -19.566666666666666,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : -18.016666666666666,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : -19.616666666666667,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : -19.616666666666667,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : -18.016666666666666,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : -14.766666666666666,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : -14.816666666666666,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : -14.016666666666666,
+            "y" : -21.75
+          },
+          {
+            "x" : -14.816666666666666,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : -13.216666666666667,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : -14.816666666666666,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : -13.216666666666667,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : -14.766666666666666,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : -13.216666666666667,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : -11.55,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : -11.616666666666667,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : -11.566666666666666,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : -11.616666666666667,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : -11.55,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : -6.766666666666667,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : -6.816666666666667,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : -6.016666666666667,
+            "y" : -20.183333333333334
+          },
+          {
+            "x" : -6.766666666666667,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : -5.216666666666667,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : -6.816666666666667,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : -6.016666666666667,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : -6.766666666666667,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : -5.216666666666667,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : -3.55,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : -3.6166666666666667,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : -3.5666666666666664,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : -3.6166666666666667,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : -3.55,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : 0.43333333333333335,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : -0.3666666666666667,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : 1.1833333333333333,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : 0.38333333333333336,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : -0.4166666666666667,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : 2.8499999999999996,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : 3.5833333333333335,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : 3.5833333333333335,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : 3.5833333333333335,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : 3.5833333333333335,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : 6.05,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : 5.9833333333333325,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : 6.033333333333333,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : 5.9833333333333325,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : 6.05,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : 12.383333333333333,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : 10.783333333333333,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : 11.583333333333332,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : 12.383333333333333,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : 12.383333333333333,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : 12.383333333333333,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : 14.049999999999999,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : 13.983333333333333,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : 14.033333333333333,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : 13.983333333333333,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : 14.049999999999999,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : 17.183333333333334,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : 18.78333333333333,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : 17.983333333333334,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : 17.183333333333334,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : 17.183333333333334,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : 17.183333333333334,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : 18.78333333333333,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : 18.78333333333333,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : 18.78333333333333,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : 20.45,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : 21.183333333333334,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : 21.183333333333334,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : 21.183333333333334,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : 20.45,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : 24.383333333333333,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : 24.383333333333333,
+            "y" : -20.183333333333334
+          },
+          {
+            "x" : 23.583333333333332,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : 25.183333333333334,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : 23.65,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : 23.583333333333332,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : 25.183333333333334,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : 23.583333333333332,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : 25.183333333333334,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : 26.78333333333333,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : 28.433333333333334,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : 26.833333333333332,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : 26.78333333333333,
+            "y" : -21.016666666666666
+          },
+          {
+            "x" : 26.78333333333333,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : 26.78333333333333,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : 29.183333333333334,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : 29.183333333333334,
+            "y" : -19.416666666666668
+          },
+          {
+            "x" : 29.183333333333334,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : 29.183333333333334,
+            "y" : -22.616666666666667
+          },
+          {
+            "x" : -12.416666666666668,
+            "y" : -25.416666666666668
+          },
+          {
+            "x" : -10.816666666666666,
+            "y" : -27.816666666666666
+          },
+          {
+            "x" : -11.616666666666667,
+            "y" : -28.616666666666667
+          },
+          {
+            "x" : -12.416666666666668,
+            "y" : -26.21666666666667
+          },
+          {
+            "x" : -12.416666666666668,
+            "y" : -27.016666666666666
+          },
+          {
+            "x" : -12.416666666666668,
+            "y" : -27.816666666666666
+          },
+          {
+            "x" : -10.816666666666666,
+            "y" : -27.016666666666666
+          },
+          {
+            "x" : -10.816666666666666,
+            "y" : -26.21666666666667
+          },
+          {
+            "x" : -10.816666666666666,
+            "y" : -25.416666666666668
+          },
+          {
+            "x" : -8.416666666666668,
+            "y" : -25.416666666666668
+          },
+          {
+            "x" : -8.383333333333333,
+            "y" : -26.183333333333334
+          },
+          {
+            "x" : -9.216666666666667,
+            "y" : -26.21666666666667
+          },
+          {
+            "x" : -7.616666666666667,
+            "y" : -26.21666666666667
+          },
+          {
+            "x" : -9.15,
+            "y" : -27.016666666666666
+          },
+          {
+            "x" : -9.216666666666667,
+            "y" : -27.816666666666666
+          },
+          {
+            "x" : -7.616666666666666,
+            "y" : -27.816666666666666
+          },
+          {
+            "x" : -9.216666666666667,
+            "y" : -28.616666666666667
+          },
+          {
+            "x" : -7.616666666666667,
+            "y" : -28.616666666666667
+          },
+          {
+            "x" : -6.0166666666666675,
+            "y" : -25.416666666666668
+          },
+          {
+            "x" : -4.366666666666666,
+            "y" : -27.016666666666666
+          },
+          {
+            "x" : -5.966666666666667,
+            "y" : -26.21666666666667
+          },
+          {
+            "x" : -6.0166666666666675,
+            "y" : -27.016666666666666
+          },
+          {
+            "x" : -6.0166666666666675,
+            "y" : -27.816666666666666
+          },
+          {
+            "x" : -6.0166666666666675,
+            "y" : -28.616666666666667
+          },
+          {
+            "x" : -3.6166666666666667,
+            "y" : -26.21666666666667
+          },
+          {
+            "x" : -3.6166666666666667,
+            "y" : -25.416666666666668
+          },
+          {
+            "x" : -3.6166666666666667,
+            "y" : -27.816666666666666
+          },
+          {
+            "x" : -3.6166666666666667,
+            "y" : -28.616666666666667
+          },
+          {
+            "x" : -0.4166666666666667,
+            "y" : -25.416666666666668
+          },
+          {
+            "x" : 2.033333333333333,
+            "y" : -26.21666666666667
+          },
+          {
+            "x" : 1.1833333333333333,
+            "y" : -27.016666666666666
+          },
+          {
+            "x" : -0.3666666666666667,
+            "y" : -26.21666666666667
+          },
+          {
+            "x" : -0.4166666666666667,
+            "y" : -27.016666666666666
+          },
+          {
+            "x" : -0.4166666666666667,
+            "y" : -27.816666666666666
+          },
+          {
+            "x" : -0.4166666666666667,
+            "y" : -28.616666666666667
+          },
+          {
+            "x" : 2.783333333333333,
+            "y" : -27.016666666666666
+          },
+          {
+            "x" : 2.783333333333333,
+            "y" : -27.816666666666666
+          },
+          {
+            "x" : 2.783333333333333,
+            "y" : -25.416666666666668
+          },
+          {
+            "x" : 2.783333333333333,
+            "y" : -28.616666666666667
+          },
+          {
+            "x" : 5.183333333333333,
+            "y" : -25.416666666666668
+          },
+          {
+            "x" : 5.183333333333333,
+            "y" : -26.183333333333334
+          },
+          {
+            "x" : 4.383333333333333,
+            "y" : -26.21666666666667
+          },
+          {
+            "x" : 5.9833333333333325,
+            "y" : -26.21666666666667
+          },
+          {
+            "x" : 4.45,
+            "y" : -27.016666666666666
+          },
+          {
+            "x" : 4.383333333333333,
+            "y" : -27.816666666666666
+          },
+          {
+            "x" : 5.983333333333333,
+            "y" : -27.816666666666666
+          },
+          {
+            "x" : 4.383333333333333,
+            "y" : -28.616666666666667
+          },
+          {
+            "x" : 5.9833333333333325,
+            "y" : -28.616666666666667
+          },
+          {
+            "x" : 7.633333333333334,
+            "y" : -25.416666666666668
+          },
+          {
+            "x" : 9.183333333333334,
+            "y" : -27.816666666666666
+          },
+          {
+            "x" : 7.583333333333333,
+            "y" : -26.21666666666667
+          },
+          {
+            "x" : 8.383333333333333,
+            "y" : -26.183333333333334
+          },
+          {
+            "x" : 7.633333333333334,
+            "y" : -27.016666666666666
+          },
+          {
+            "x" : 9.183333333333334,
+            "y" : -26.21666666666667
+          },
+          {
+            "x" : 7.583333333333333,
+            "y" : -27.816666666666666
+          },
+          {
+            "x" : 7.583333333333333,
+            "y" : -28.616666666666667
+          },
+          {
+            "x" : 9.183333333333334,
+            "y" : -28.616666666666667
+          },
+          {
+            "x" : 10.783333333333333,
+            "y" : -25.416666666666668
+          },
+          {
+            "x" : 12.383333333333333,
+            "y" : -26.21666666666667
+          },
+          {
+            "x" : 12.383333333333333,
+            "y" : -27.816666666666666
+          },
+          {
+            "x" : 10.783333333333333,
+            "y" : -26.21666666666667
+          },
+          {
+            "x" : 10.833333333333334,
+            "y" : -27.016666666666666
+          },
+          {
+            "x" : 10.783333333333333,
+            "y" : -27.816666666666666
+          },
+          {
+            "x" : 10.783333333333333,
+            "y" : -28.616666666666667
+          },
+          {
+            "x" : 12.383333333333333,
+            "y" : -25.416666666666668
+          },
+          {
+            "x" : 12.383333333333333,
+            "y" : -28.616666666666667
+          }
+        ],
+        "sketch" : "55C176CA-627B-4FAE-A729-65553A34572F",
+        "symmetric" : false,
+        "taper" : "0",
+        "targets" : [
+          "63E8BD31-B988-4A0A-8E5E-A8D25C9AB0DC"
+        ],
+        "type" : "extrude"
+      },
+      "name" : "Text cut",
+      "suppressed" : false
+    },
+    {
+      "id" : "6489F71F-B94B-42E8-ADA3-8672FA876EDA",
+      "kind" : {
+        "plane" : {
+          "offset" : "4",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "shapes" : [
+          {
+            "construction" : false,
+            "id" : "E1FA754B-A24E-434C-96ED-D63BF0A1CC68",
+            "kind" : {
+              "anchor" : "corner",
+              "angle" : "0",
+              "height" : "2.3",
+              "position" : {
+                "x" : "-25.55",
+                "y" : "-22.15"
+              },
+              "type" : "rectangle",
+              "width" : "0.7"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "EFF3D313-8A6E-4D78-8FE0-2F62DD2BA9D9",
+            "kind" : {
+              "anchor" : "corner",
+              "angle" : "0",
+              "height" : "2.3",
+              "position" : {
+                "x" : "-22.35",
+                "y" : "-22.15"
+              },
+              "type" : "rectangle",
+              "width" : "0.7"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "A3119DB6-1C59-4AFD-B5AE-8E5E5DF16A43",
+            "kind" : {
+              "anchor" : "corner",
+              "angle" : "0",
+              "height" : "0.7",
+              "position" : {
+                "x" : "-19.15",
+                "y" : "-20.55"
+              },
+              "type" : "rectangle",
+              "width" : "0.7"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "A7CEE004-FD40-4CBB-89F2-01CBDAC56826",
+            "kind" : {
+              "anchor" : "corner",
+              "angle" : "0",
+              "height" : "2.3",
+              "position" : {
+                "x" : "-14.35",
+                "y" : "-22.15"
+              },
+              "type" : "rectangle",
+              "width" : "0.7"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "C9882309-506F-40D9-96A5-E0A648983BF2",
+            "kind" : {
+              "anchor" : "corner",
+              "angle" : "0",
+              "height" : "0.7",
+              "position" : {
+                "x" : "-6.35",
+                "y" : "-20.55"
+              },
+              "type" : "rectangle",
+              "width" : "0.7"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "2443A4F9-2C91-4BB9-A63B-5007D246ED99",
+            "kind" : {
+              "anchor" : "corner",
+              "angle" : "0",
+              "height" : "0.7",
+              "position" : {
+                "x" : "-6.35",
+                "y" : "-22.15"
+              },
+              "type" : "rectangle",
+              "width" : "0.7"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "C2AA3DB7-7560-4769-9822-C0E1D8AEC7DB",
+            "kind" : {
+              "anchor" : "corner",
+              "angle" : "0",
+              "height" : "0.7",
+              "position" : {
+                "x" : "24.05",
+                "y" : "-20.55"
+              },
+              "type" : "rectangle",
+              "width" : "0.7"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "909BAA40-FE36-4FA7-A1CD-E9F7315C3540",
+            "kind" : {
+              "anchor" : "corner",
+              "angle" : "0",
+              "height" : "0.7",
+              "position" : {
+                "x" : "-8.75",
+                "y" : "-26.55"
+              },
+              "type" : "rectangle",
+              "width" : "0.7"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "1E090D9E-49F7-4F0F-A49F-64A295D120FD",
+            "kind" : {
+              "anchor" : "corner",
+              "angle" : "0",
+              "height" : "0.7",
+              "position" : {
+                "x" : "4.85",
+                "y" : "-26.55"
+              },
+              "type" : "rectangle",
+              "width" : "0.7"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "A84FDFC4-ED90-4B5F-B4CA-E4736A9C6A30",
+            "kind" : {
+              "anchor" : "corner",
+              "angle" : "0",
+              "height" : "0.7",
+              "position" : {
+                "x" : "8.05",
+                "y" : "-26.55"
+              },
+              "type" : "rectangle",
+              "width" : "0.7"
+            }
+          }
+        ],
+        "type" : "sketch"
+      },
+      "name" : "Text islands",
+      "suppressed" : false
+    },
+    {
+      "id" : "D09E1F45-AA98-46B6-AD56-E17F0576DB5A",
+      "kind" : {
+        "distance" : "-text_depth",
+        "operation" : "join",
+        "regions" : [
+          {
+            "x" : -25.21666666666667,
+            "y" : -21.75
+          },
+          {
+            "x" : -22.016666666666666,
+            "y" : -21.75
+          },
+          {
+            "x" : -18.816666666666666,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : -14.016666666666667,
+            "y" : -21.75
+          },
+          {
+            "x" : -6.0166666666666675,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : -6.0166666666666675,
+            "y" : -21.816666666666666
+          },
+          {
+            "x" : 24.383333333333333,
+            "y" : -20.21666666666667
+          },
+          {
+            "x" : -8.416666666666668,
+            "y" : -26.21666666666667
+          },
+          {
+            "x" : 5.183333333333333,
+            "y" : -26.21666666666667
+          },
+          {
+            "x" : 8.383333333333333,
+            "y" : -26.21666666666667
+          }
+        ],
+        "sketch" : "6489F71F-B94B-42E8-ADA3-8672FA876EDA",
+        "symmetric" : false,
+        "taper" : "0",
+        "targets" : [
+          "63E8BD31-B988-4A0A-8E5E-A8D25C9AB0DC"
+        ],
+        "type" : "extrude"
+      },
+      "name" : "Text holes",
+      "suppressed" : false
+    },
+    {
+      "id" : "44624890-4D34-4807-90E3-8FAB4F6C6C5B",
+      "kind" : {
+        "plane" : {
+          "offset" : "-16",
+          "plane" : "yz",
+          "type" : "standard"
+        },
+        "shapes" : [
+          {
+            "construction" : false,
+            "id" : "52D687AE-C82B-473A-96A1-F8DE16C20DB0",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "-16",
+                  "y" : "85.5"
+                },
+                {
+                  "x" : "16",
+                  "y" : "85.5"
+                },
+                {
+                  "x" : "16",
+                  "y" : "97.5"
+                },
+                {
+                  "x" : "12",
+                  "y" : "97.5"
+                },
+                {
+                  "x" : "12",
+                  "y" : "95.5"
+                },
+                {
+                  "x" : "8",
+                  "y" : "95.5"
+                },
+                {
+                  "x" : "8",
+                  "y" : "101.5"
+                },
+                {
+                  "x" : "4",
+                  "y" : "101.5"
+                },
+                {
+                  "x" : "4",
+                  "y" : "97.5"
+                },
+                {
+                  "x" : "0",
+                  "y" : "97.5"
+                },
+                {
+                  "x" : "0",
+                  "y" : "95.5"
+                },
+                {
+                  "x" : "-4",
+                  "y" : "95.5"
+                },
+                {
+                  "x" : "-4",
+                  "y" : "101.5"
+                },
+                {
+                  "x" : "-8",
+                  "y" : "101.5"
+                },
+                {
+                  "x" : "-8",
+                  "y" : "95.5"
+                },
+                {
+                  "x" : "-12",
+                  "y" : "95.5"
+                },
+                {
+                  "x" : "-12",
+                  "y" : "97.5"
+                },
+                {
+                  "x" : "-16",
+                  "y" : "97.5"
+                }
+              ]
+            }
+          }
+        ],
+        "type" : "sketch"
+      },
+      "name" : "Fire side outline",
+      "suppressed" : false
+    },
+    {
+      "id" : "9EE9A09C-56B5-4D78-8921-C60FDEC8745E",
+      "kind" : {
+        "distance" : "-32",
+        "operation" : "newBody",
+        "regions" : [
+          {
+            "x" : -10,
+            "y" : 90.5
+          }
+        ],
+        "sketch" : "9CF55F82-4D3C-4641-A026-CA4EAF54334B",
+        "symmetric" : false,
+        "taper" : "0",
+        "targets" : [
+
+        ],
+        "type" : "extrude"
+      },
+      "name" : "Fire",
+      "suppressed" : false
+    },
+    {
+      "id" : "AFF31B8E-2A47-4740-8B13-F37288EE0BD6",
+      "kind" : {
+        "dimensions" : [
+          "34",
+          "24",
+          "10"
+        ],
+        "kind" : "box",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "95.5",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+          "9EE9A09C-56B5-4D78-8921-C60FDEC8745E"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Fire front back only",
+      "suppressed" : false
+    },
+    {
+      "id" : "7DFAB65F-B0B5-4939-AF90-3B08D02219DD",
+      "kind" : {
+        "distance" : "32",
+        "operation" : "newBody",
+        "regions" : [
+          {
+            "x" : -10,
+            "y" : 90.5
+          }
+        ],
+        "sketch" : "44624890-4D34-4807-90E3-8FAB4F6C6C5B",
+        "symmetric" : false,
+        "taper" : "0",
+        "targets" : [
+
+        ],
+        "type" : "extrude"
+      },
+      "name" : "Fire sides",
+      "suppressed" : false
+    },
+    {
+      "id" : "3E57BD71-BA8B-49CE-8618-2CAE6C8D357C",
+      "kind" : {
+        "dimensions" : [
+          "24",
+          "34",
+          "10"
+        ],
+        "kind" : "box",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "95.5",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+          "7DFAB65F-B0B5-4939-AF90-3B08D02219DD"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Fire sides only",
+      "suppressed" : false
+    },
+    {
+      "id" : "423BE5F1-446D-498A-A912-AD614B176FC8",
+      "kind" : {
+        "keepTools" : false,
+        "operation" : "join",
+        "target" : "9EE9A09C-56B5-4D78-8921-C60FDEC8745E",
+        "tools" : [
+          "7DFAB65F-B0B5-4939-AF90-3B08D02219DD"
+        ],
+        "type" : "combine"
+      },
+      "name" : "Fire join sides",
+      "suppressed" : false
+    },
+    {
+      "id" : "821DAFBF-7A1E-4318-8060-9DD5E8443AE2",
+      "kind" : {
+        "keepTools" : true,
+        "operation" : "intersect",
+        "target" : "9EE9A09C-56B5-4D78-8921-C60FDEC8745E",
+        "tools" : [
+          "E2B484DC-1C07-4D0F-A9EF-8827E5C8AA4B"
+        ],
+        "type" : "combine"
+      },
+      "name" : "Fire from head",
+      "suppressed" : false
+    },
+    {
+      "id" : "C8906EE4-E627-4EC2-9523-6070AD3E9853",
+      "kind" : {
+        "plane" : {
+          "offset" : "-17",
+          "plane" : "yz",
+          "type" : "standard"
+        },
+        "shapes" : [
+          {
+            "construction" : false,
+            "id" : "902579A8-10B4-4E4C-B339-5EABD1CE53EF",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "-17",
+                  "y" : "84"
+                },
+                {
+                  "x" : "17",
+                  "y" : "84"
+                },
+                {
+                  "x" : "17",
+                  "y" : "97.5 + fire_clr"
+                },
+                {
+                  "x" : "12 - fire_clr",
+                  "y" : "97.5 + fire_clr"
+                },
+                {
+                  "x" : "12 - fire_clr",
+                  "y" : "95.5 + fire_clr"
+                },
+                {
+                  "x" : "8 + fire_clr",
+                  "y" : "95.5 + fire_clr"
+                },
+                {
+                  "x" : "8 + fire_clr",
+                  "y" : "101.5 + fire_clr"
+                },
+                {
+                  "x" : "4 - fire_clr",
+                  "y" : "101.5 + fire_clr"
+                },
+                {
+                  "x" : "4 - fire_clr",
+                  "y" : "97.5 + fire_clr"
+                },
+                {
+                  "x" : "-fire_clr",
+                  "y" : "97.5 + fire_clr"
+                },
+                {
+                  "x" : "-fire_clr",
+                  "y" : "95.5 + fire_clr"
+                },
+                {
+                  "x" : "-4 + fire_clr",
+                  "y" : "95.5 + fire_clr"
+                },
+                {
+                  "x" : "-4 + fire_clr",
+                  "y" : "101.5 + fire_clr"
+                },
+                {
+                  "x" : "-8 - fire_clr",
+                  "y" : "101.5 + fire_clr"
+                },
+                {
+                  "x" : "-8 - fire_clr",
+                  "y" : "95.5 + fire_clr"
+                },
+                {
+                  "x" : "-12 + fire_clr",
+                  "y" : "95.5 + fire_clr"
+                },
+                {
+                  "x" : "-12 + fire_clr",
+                  "y" : "97.5 + fire_clr"
+                },
+                {
+                  "x" : "-17",
+                  "y" : "97.5 + fire_clr"
+                }
+              ]
+            }
+          }
+        ],
+        "type" : "sketch"
+      },
+      "name" : "Fire side seat outline",
+      "suppressed" : false
+    },
+    {
+      "id" : "23317FBE-E766-45D6-B803-3075CD7822D7",
+      "kind" : {
+        "distance" : "-34",
+        "operation" : "newBody",
+        "regions" : [
+          {
+            "x" : 10.625,
+            "y" : 90.23333333333333
+          }
+        ],
+        "sketch" : "9961E028-57F1-4641-B335-3A66A0E476A5",
+        "symmetric" : false,
+        "taper" : "0",
+        "targets" : [
+
+        ],
+        "type" : "extrude"
+      },
+      "name" : "Seat tool fb",
+      "suppressed" : false
+    },
+    {
+      "id" : "15BD65EF-DC13-47A6-8456-759C2248E771",
+      "kind" : {
+        "dimensions" : [
+          "36",
+          "24 - 2*fire_clr",
+          "10"
+        ],
+        "kind" : "box",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "95.5 + fire_clr",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+          "23317FBE-E766-45D6-B803-3075CD7822D7"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Seat tool fb trim",
+      "suppressed" : false
+    },
+    {
+      "id" : "D6D5C370-F1FD-484D-AF53-42A0FBBCE8B3",
+      "kind" : {
+        "distance" : "34",
+        "operation" : "newBody",
+        "regions" : [
+          {
+            "x" : 10.625,
+            "y" : 90.23333333333333
+          }
+        ],
+        "sketch" : "C8906EE4-E627-4EC2-9523-6070AD3E9853",
+        "symmetric" : false,
+        "taper" : "0",
+        "targets" : [
+
+        ],
+        "type" : "extrude"
+      },
+      "name" : "Seat tool sides",
+      "suppressed" : false
+    },
+    {
+      "id" : "C50B20C2-C573-48D9-9D23-AFAA18E4EA2A",
+      "kind" : {
+        "dimensions" : [
+          "24 - 2*fire_clr",
+          "36",
+          "10"
+        ],
+        "kind" : "box",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "95.5 + fire_clr",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+          "D6D5C370-F1FD-484D-AF53-42A0FBBCE8B3"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Seat tool sides trim",
+      "suppressed" : false
+    },
+    {
+      "id" : "174B6D5A-E982-4196-AD25-A338B40942D8",
+      "kind" : {
+        "keepTools" : false,
+        "operation" : "cut",
+        "target" : "E2B484DC-1C07-4D0F-A9EF-8827E5C8AA4B",
+        "tools" : [
+          "23317FBE-E766-45D6-B803-3075CD7822D7",
+          "D6D5C370-F1FD-484D-AF53-42A0FBBCE8B3"
+        ],
+        "type" : "combine"
+      },
+      "name" : "Fire seat",
+      "suppressed" : false
+    },
+    {
+      "id" : "42CCD10D-89B1-4F25-B7AC-F8C1ED2E69E5",
+      "kind" : {
+        "dimensions" : [
+          "3",
+          "5"
+        ],
+        "kind" : "cylinder",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "95",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "-6",
+          "y" : "0"
+        },
+        "targets" : [
+          "9EE9A09C-56B5-4D78-8921-C60FDEC8745E"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Fire peg left",
+      "suppressed" : false
+    },
+    {
+      "id" : "1410B869-65F2-49EC-A3CE-EF0D7694BBE8",
+      "kind" : {
+        "dimensions" : [
+          "3",
+          "5"
+        ],
+        "kind" : "cylinder",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "95",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "6",
+          "y" : "0"
+        },
+        "targets" : [
+          "9EE9A09C-56B5-4D78-8921-C60FDEC8745E"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Fire peg right",
+      "suppressed" : false
+    },
+    {
+      "id" : "FF757967-FDD0-44DE-B1BF-B88EFDCBD355",
+      "kind" : {
+        "dimensions" : [
+          "3 + 2*fire_clr",
+          "6"
+        ],
+        "kind" : "cylinder",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "94.5",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "-6",
+          "y" : "0"
+        },
+        "targets" : [
+          "E2B484DC-1C07-4D0F-A9EF-8827E5C8AA4B"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Fire peg hole left",
+      "suppressed" : false
+    },
+    {
+      "id" : "4EED854C-D03A-46CF-9CF8-F61F1F075EF9",
+      "kind" : {
+        "dimensions" : [
+          "3 + 2*fire_clr",
+          "6"
+        ],
+        "kind" : "cylinder",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "94.5",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "6",
+          "y" : "0"
+        },
+        "targets" : [
+          "E2B484DC-1C07-4D0F-A9EF-8827E5C8AA4B"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Fire peg hole right",
+      "suppressed" : false
+    }
+  ],
+  "formatVersion" : 1,
+  "name" : "Blaze",
+  "parameters" : [
+    {
+      "comment" : "Rod socket: ball centre depth below rod face. Deeper = harder snap, stronger hold",
+      "expression" : "1.2",
+      "id" : "FC130DFA-A466-4CC1-A06B-E1D8F2D28B6D",
+      "name" : "socket_depth"
+    },
+    {
+      "comment" : "Width of the flex slits in the sockets",
+      "expression" : "0.8",
+      "id" : "FE07D24D-27AA-49D8-B011-96D54450097B",
+      "name" : "slit_w"
+    },
+    {
+      "comment" : "Diameter of the ball on top of the column (head joint)",
+      "expression" : "8",
+      "id" : "BAFDE0B3-AE85-4C6F-A252-D58CDBC01CC4",
+      "name" : "head_ball_d"
+    },
+    {
+      "comment" : "Head socket: extra radius over the head ball",
+      "expression" : "0.1",
+      "id" : "F59AF5A6-D429-42D9-88CE-CDD0233C7694",
+      "name" : "head_socket_clr"
+    },
+    {
+      "comment" : "Head socket: ball centre height above head underside. Deeper = harder snap",
+      "expression" : "1.8",
+      "id" : "DF58B5E1-60CE-4EEF-B181-3FBE35DB73D9",
+      "name" : "head_socket_depth"
+    },
+    {
+      "comment" : "Arm cross bore: extra radius over the column, lets a level turn",
+      "expression" : "0.15",
+      "id" : "EE3FCD46-FEA2-414F-84B1-63DFB03AAE6C",
+      "name" : "bore_clr"
+    },
+    {
+      "comment" : "Eye and pupil blocks: gap per side in the head pocket (press fit)",
+      "expression" : "0.05",
+      "id" : "BD743D26-53D5-4946-9023-33BB9758972F",
+      "name" : "eye_clr"
+    },
+    {
+      "comment" : "How deep the letters are sunk into the base",
+      "expression" : "0.6",
+      "id" : "7FDD559C-58BA-40C3-A61D-560752A80213",
+      "name" : "text_depth"
+    },
+    {
+      "comment" : "Diameter of the balls on the arm crosses (rod joints)",
+      "expression" : "5",
+      "id" : "EBFCC9E8-CEEA-44EA-9E4E-204C47AF0E4D",
+      "name" : "ball_d"
+    },
+    {
+      "comment" : "Rod socket: extra radius over the ball. Yellow PETG glow fit",
+      "expression" : "0.1",
+      "id" : "815CA1B5-FBF2-49C9-B573-5C08D3CB5550",
+      "name" : "socket_clr"
+    },
+    {
+      "comment" : "Gap between fire part (lower head) and upper head, per side, also around its pegs",
+      "expression" : "0.1",
+      "id" : "BB84409A-C965-4C45-AAA7-B18792560978",
+      "name" : "fire_clr"
+    }
+  ],
+  "printer" : "bambu-a1-mini",
+  "units" : "mm"
+}
