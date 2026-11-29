@@ -22,7 +22,7 @@ One guided path from a description to a finished print. Claude asks, designs, ex
 | 2 Design | Builds the model in Fillet, shows renders | say "ok" or what to change |
 | 3 Record | Stores printer and filament per colour | nothing |
 | 4 Export | Lays parts flat, checks fit on the bed, exports one file per colour | nothing |
-| 5 Bambu project | First time: guides you click by click. Later: puts new shapes into your project | first time: set up and save |
+| 5 Bambu project | First time: builds the project with plates, filaments and colours. Later: puts new shapes into it | check it on screen |
 | 6 Save | Commits, pushes, reopens Bambu Studio in the same place | nothing |
 | 7 Print | Tells you which spool per plate and how to assemble; asks how each joint fits; tunes and repeats | slice, print, report fit |
 

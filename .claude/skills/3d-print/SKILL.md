@@ -61,7 +61,7 @@ Printer and filament of every plate must be known and written down. Never assume
 
 - Read `printer` and `filaments` from `layout.json`. What Alex said in this conversation wins: update the file.
 - Anything missing: ask (phase 1, points 5 and 6), all in one round.
-- Per plate store `material`, `colour` and the Bambu Studio `preset` name. Pick the preset from `~/Library/Application Support/BambuStudio/system/BBL/filament/`; no preset for the brand: use `Generic <type>` and say so.
+- Per plate store `material`, `colour`, `hex` (colour code for the Bambu Studio slot) and the Bambu Studio `preset` name. Pick the preset from `~/Library/Application Support/BambuStudio/system/BBL/filament/`; no preset for the brand: use `Generic <type>` and say so.
 - The Fillet design's printer (`get_design`) must be the same model.
 
 ## Phase 4: export plates
@@ -81,22 +81,15 @@ Then:
 
 ## Phase 5: Bambu Studio project
 
-**No project yet (new model).** Commit and push what exists, then import the plate files into Bambu Studio myself:
+**No project yet (new model).** Commit and push what exists, then build the project myself, from the repo root:
 
 ```
-.claude/skills/3d-print/reopen_bambu.sh "<model>/plate1-<colour>.3mf" "<model>/plate2-<colour>.3mf" ...
+python3 .claude/skills/3d-print/new_bambu_project.py "<model>" "<another model>/<its project>" "<model>/<Name>.3mf"
 ```
 
-If Bambu Studio is running, this closes it first. Run the unsaved check against the project it has open (first entry of `recent_projects` in `BambuStudio.conf`); differences, or a project I cannot identify: **STOP** and ask Alex before closing. Everything lands on one plate (seen 2026-11-22), so then guide Alex, one numbered step at a time:
+It takes printer, process and bed from the other model's project (same printer required), and writes one plate per plate file, each object on its own plate, one filament slot per plate with the preset and `hex` colour from `layout.json`, each object assigned to its slot. Never open the bare plate files in Bambu Studio: that is a plain import, everything lands grey on one plate (seen 2026-11-22 and 2026-11-29).
 
-1. Check the printer and nozzle from `layout.json`.
-2. Confirm that all plate files are imported, one object per file.
-3. Add plates (`+`) until there is one per plate file. Each imported file is one object; put each on its own plate. Press `A` on a plate if parts overlap. Do not rotate parts, they already lie flat.
-4. Filaments: one slot per plate, with the preset and colour from `layout.json`. Read them out to Alex as a list.
-5. Right-click each object > Change Filament > its slot.
-6. Save the project into the model folder.
-
-**STOP** until Alex says it is saved. Then add the file name as `project` to `layout.json`.
+Then add the file name as `project` to `layout.json`, open the project with `reopen_bambu.sh`, and read back from the session's newest `_temp_*.config` what Bambu Studio loaded: printer, process, filament presets, colours. Ask Alex to confirm on screen: plate count, right parts on each plate, no warning. **STOP** until confirmed, then commit.
 
 **Project exists.**
 
@@ -143,6 +136,7 @@ Never call a fit verified that Alex has not printed and confirmed.
 - Never run `open` on Bambu Studio while an instance is running, with or without `-n`. It always spawns a second window on this machine. Only `reopen_bambu.sh` may open it.
 - The window must come back in the same place on the same monitor.
 - Quitting discards unsaved changes. Never close without the unsaved check.
+- Bambu Studio with unsaved work does not quit: it shows a save dialog I cannot click, and `reopen_bambu.sh` times out. Never send a second quit. Tell Alex what is unsaved and ask: close it himself, or force quit (`pkill -KILL -i bambustudio`), which only Alex may order. Never let that dialog save over a project file I built.
 - Do not edit print settings inside the project file. On load Bambu Studio applies its own preset values by preset name again, so such edits are silently dropped (seen 2026-11-22: wall speeds written into the file came back as the preset's 200/300). Choosing a different filament preset by name does work. A setting that must differ from the preset is changed by Alex in Bambu Studio and saved there.
 - I cannot see inside Bambu Studio. What it shows, Alex has to confirm.
 

@@ -1,11 +1,12 @@
 {
   "design": "Blaze",
   "source": "blaze.fillet",
+  "project": "Blaze.3mf",
   "printer": "Bambu Lab A1 mini 0.4 nozzle",
   "filaments": {
-    "plate1-yellow.3mf": {"material": "SUNLU PETG glow", "colour": "yellow", "preset": "SUNLU PETG @BBL A1M"},
-    "plate2-black.3mf": {"material": "SUNLU PETG HF", "colour": "black", "preset": "Generic PETG HF @BBL A1M"},
-    "plate3-white.3mf": {"material": "SUNLU PLA+", "colour": "white", "preset": "SUNLU PLA+ @BBL A1M"}
+    "plate1-yellow.3mf": {"material": "SUNLU PETG glow", "colour": "yellow", "hex": "#F2D21F", "preset": "SUNLU PETG @BBL A1M"},
+    "plate2-black.3mf": {"material": "SUNLU PETG HF", "colour": "black", "hex": "#000000", "preset": "Generic PETG HF @BBL A1M"},
+    "plate3-white.3mf": {"material": "SUNLU PLA+", "colour": "white", "hex": "#FFFFFF", "preset": "SUNLU PLA+ @BBL A1M"}
   },
   "plates": {
     "plate1-yellow.3mf": ["Head", "Rod top", "Rod mid", "Rod low"],
