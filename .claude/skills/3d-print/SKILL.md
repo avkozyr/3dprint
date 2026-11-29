@@ -81,10 +81,16 @@ Then:
 
 ## Phase 5: Bambu Studio project
 
-**No project yet (new model).** Commit and push what exists, then guide Alex, one numbered step at a time, to do this once in Bambu Studio. I do not open Bambu Studio for it.
+**No project yet (new model).** Commit and push what exists, then import the plate files into Bambu Studio myself:
 
-1. Select the printer and nozzle from `layout.json`.
-2. Import all plate files of the model folder (File > Import, select them together).
+```
+.claude/skills/3d-print/reopen_bambu.sh "<model>/plate1-<colour>.3mf" "<model>/plate2-<colour>.3mf" ...
+```
+
+If Bambu Studio is running, this closes it first. Run the unsaved check against the project it has open (first entry of `recent_projects` in `BambuStudio.conf`); differences, or a project I cannot identify: **STOP** and ask Alex before closing. Everything lands on one plate (seen 2026-11-22), so then guide Alex, one numbered step at a time:
+
+1. Check the printer and nozzle from `layout.json`.
+2. Confirm that all plate files are imported, one object per file.
 3. Add plates (`+`) until there is one per plate file. Each imported file is one object; put each on its own plate. Press `A` on a plate if parts overlap. Do not rotate parts, they already lie flat.
 4. Filaments: one slot per plate, with the preset and colour from `layout.json`. Read them out to Alex as a list.
 5. Right-click each object > Change Filament > its slot.

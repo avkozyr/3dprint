@@ -1,7 +1,7 @@
 #!/bin/zsh
 set -e
 
-project=$1
+files=("$@")
 here=${0:A:h}
 conf="$HOME/Library/Application Support/BambuStudio/BambuStudio.conf"
 bounds=""
@@ -42,7 +42,7 @@ open(path, "w").write(updated)
 EOF
 fi
 
-open -a BambuStudio "$project"
+open -a BambuStudio "${files[@]}"
 
 after=""
 for attempt in {1..15}; do
