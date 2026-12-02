@@ -120,6 +120,19 @@ def build(model_dir, template_path, output_path):
         preset["name"] = layout["filaments"][name]["preset"]
     colours = [layout["filaments"][name]["hex"] for name in plate_files]
     settings = filament_settings(settings, presets, colours)
+    embedded = {}
+    process = layout.get("process")
+    if process:
+        parent = settings["print_settings_id"]
+        name = f'{parent} - {layout["design"]}'
+        own = {"from": "project", "inherits": parent, "name": name, "print_settings_id": name, "version": settings["version"]}
+        own.update({key: settings[key] for key in ("print_extruder_id", "print_extruder_variant")})
+        own.update(process)
+        embedded["Metadata/process_settings_1.config"] = json.dumps(own, indent=4)
+        settings.update(process)
+        settings["print_settings_id"] = name
+        settings["inherits_group"] = [parent] + [""] * (len(plate_files) + 1)
+        settings["different_settings_to_system"] = [";".join(process)] + [""] * (len(plate_files) + 1)
 
     next_id = 1
     object_files = {}
@@ -164,11 +177,16 @@ def build(model_dir, template_path, output_path):
         )
         items.append(f'  <item objectid="{object_id}" p:UUID="{uuid.uuid4()}" transform="{translation(origin)}" printable="1"/>')
         faces = sum(len(triangles) for _, triangles in meshes)
+        overrides = "".join(
+            f'    <metadata key="{key}" value="{value}"/>\n'
+            for key, value in layout.get("object_settings", {}).get(plate_file, {}).items()
+        )
         objects.append(
             f'  <object id="{object_id}">\n'
             f'    <metadata key="name" value="{Path(plate_file).stem}"/>\n'
             f'    <metadata key="extruder" value="{index + 1}"/>\n'
-            f'    <metadata face_count="{faces}"/>\n' + "\n".join(parts) + "\n  </object>"
+            + overrides
+            + f'    <metadata face_count="{faces}"/>\n' + "\n".join(parts) + "\n  </object>"
         )
         plates.append(
             "  <plate>\n"
@@ -210,6 +228,8 @@ def build(model_dir, template_path, output_path):
             + "\n  <assemble>\n" + "\n".join(assemble) + "\n  </assemble>\n</config>\n",
         )
         archive.writestr("Metadata/project_settings.config", json.dumps(settings, indent=4))
+        for name, text in embedded.items():
+            archive.writestr(name, text)
         archive.writestr("Metadata/cut_information.xml", '<?xml version="1.0" encoding="utf-8"?>\n<objects>\n' + "\n".join(cuts) + "\n</objects>\n")
         archive.writestr(
             "Metadata/filament_sequence.json",

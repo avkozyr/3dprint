@@ -1,16 +1,25 @@
 {
   "bodyColors" : {
     "05EE3048-38BA-4BE2-B39B-B781F28384FE" : "#F2D21F",
+    "0BCD3262-1525-4706-9980-02B805A85234" : "#F2D21F",
     "1ACB1CFD-8346-462A-8BF0-DEE77F63A80B" : "#F2D21F",
     "1B31C4E9-D319-4789-9CE9-E8ED0FD11929" : "#2A2A2A",
     "1BEF2CC9-A655-4911-8676-241A56875CD7" : "#F2D21F",
     "1F8485FC-5C09-402E-BAB3-59690715E352" : "#F5F5F5",
+    "459C8E63-69B5-4679-8B74-37E873B65173" : "#F2D21F",
     "63E8BD31-B988-4A0A-8E5E-A8D25C9AB0DC" : "#2A2A2A",
     "787AF652-1B86-4AA9-B3B6-C915B32D119E" : "#2A2A2A",
+    "81651A28-B9E7-40D9-9C3D-70B9532FDC61" : "#F2D21F",
+    "851DAEBB-9128-496D-8E54-DAAB7C062779" : "#F2D21F",
     "9EE9A09C-56B5-4D78-8921-C60FDEC8745E" : "#F5F5F5",
+    "A2D0915B-F7D5-418C-A04A-35DD472B2F80" : "#F2D21F",
+    "A50CDDBF-4CD5-4BF7-AD73-C9A1571AD874" : "#F2D21F",
     "BA4EEB6E-AE08-4026-B383-5113148EF158" : "#2A2A2A",
+    "DF3E16BF-787E-4124-B2FA-5CD932031C65" : "#F2D21F",
     "E1CC45AF-EAEB-4AE2-878A-56517F29AF18" : "#2A2A2A",
-    "E2B484DC-1C07-4D0F-A9EF-8827E5C8AA4B" : "#F2D21F"
+    "E2B484DC-1C07-4D0F-A9EF-8827E5C8AA4B" : "#F2D21F",
+    "E5BEB7A8-4675-4189-8ECE-60D315E17215" : "#F2D21F",
+    "FE0EADE2-964D-4B2D-8377-E5B57A080419" : "#F2D21F"
   },
   "features" : [
     {
@@ -826,25 +835,6 @@
       "suppressed" : false
     },
     {
-      "id" : "3643B0BB-9840-4EC3-8A5E-52A69D821321",
-      "kind" : {
-        "bodies" : [
-          "1ACB1CFD-8346-462A-8BF0-DEE77F63A80B"
-        ],
-        "layout" : {
-          "angle" : "360",
-          "axis" : {
-            "type" : "z"
-          },
-          "count" : "4",
-          "type" : "circular"
-        },
-        "type" : "pattern"
-      },
-      "name" : "Rods top x4",
-      "suppressed" : false
-    },
-    {
       "id" : "05EE3048-38BA-4BE2-B39B-B781F28384FE",
       "kind" : {
         "dimensions" : [
@@ -924,25 +914,6 @@
       "suppressed" : false
     },
     {
-      "id" : "9B10CE4D-DAE6-4A4A-BCDD-A1C2C6969B17",
-      "kind" : {
-        "bodies" : [
-          "05EE3048-38BA-4BE2-B39B-B781F28384FE"
-        ],
-        "layout" : {
-          "angle" : "360",
-          "axis" : {
-            "type" : "z"
-          },
-          "count" : "4",
-          "type" : "circular"
-        },
-        "type" : "pattern"
-      },
-      "name" : "Rods mid x4",
-      "suppressed" : false
-    },
-    {
       "id" : "1BEF2CC9-A655-4911-8676-241A56875CD7",
       "kind" : {
         "dimensions" : [
@@ -1019,25 +990,6 @@
         "type" : "primitive"
       },
       "name" : "Rod low slit",
-      "suppressed" : false
-    },
-    {
-      "id" : "794B85A2-31DB-40BE-A60C-09D61EA88CBB",
-      "kind" : {
-        "bodies" : [
-          "1BEF2CC9-A655-4911-8676-241A56875CD7"
-        ],
-        "layout" : {
-          "angle" : "360",
-          "axis" : {
-            "type" : "z"
-          },
-          "count" : "4",
-          "type" : "circular"
-        },
-        "type" : "pattern"
-      },
-      "name" : "Rods low x4",
       "suppressed" : false
     },
     {
@@ -4562,6 +4514,184 @@
         "type" : "primitive"
       },
       "name" : "Fire peg hole right",
+      "suppressed" : false
+    },
+    {
+      "id" : "0BCD3262-1525-4706-9980-02B805A85234",
+      "kind" : {
+        "bodies" : [
+          "1ACB1CFD-8346-462A-8BF0-DEE77F63A80B"
+        ],
+        "merge" : false,
+        "plane" : {
+          "offset" : "0",
+          "plane" : "yz",
+          "type" : "standard"
+        },
+        "type" : "mirror"
+      },
+      "name" : "Rod top 2",
+      "suppressed" : false
+    },
+    {
+      "id" : "FE0EADE2-964D-4B2D-8377-E5B57A080419",
+      "kind" : {
+        "bodies" : [
+          "1ACB1CFD-8346-462A-8BF0-DEE77F63A80B"
+        ],
+        "merge" : false,
+        "plane" : {
+          "offset" : "0",
+          "plane" : "xz",
+          "type" : "standard"
+        },
+        "type" : "mirror"
+      },
+      "name" : "Rod top 3",
+      "suppressed" : false
+    },
+    {
+      "id" : "E5BEB7A8-4675-4189-8ECE-60D315E17215",
+      "kind" : {
+        "bodies" : [
+          "0BCD3262-1525-4706-9980-02B805A85234"
+        ],
+        "merge" : false,
+        "plane" : {
+          "offset" : "0",
+          "plane" : "xz",
+          "type" : "standard"
+        },
+        "type" : "mirror"
+      },
+      "name" : "Rod top 4",
+      "suppressed" : false
+    },
+    {
+      "id" : "851DAEBB-9128-496D-8E54-DAAB7C062779",
+      "kind" : {
+        "bodies" : [
+          "1BEF2CC9-A655-4911-8676-241A56875CD7"
+        ],
+        "merge" : false,
+        "plane" : {
+          "offset" : "0",
+          "plane" : "yz",
+          "type" : "standard"
+        },
+        "type" : "mirror"
+      },
+      "name" : "Rod low 2",
+      "suppressed" : false
+    },
+    {
+      "id" : "459C8E63-69B5-4679-8B74-37E873B65173",
+      "kind" : {
+        "bodies" : [
+          "1BEF2CC9-A655-4911-8676-241A56875CD7"
+        ],
+        "merge" : false,
+        "plane" : {
+          "offset" : "0",
+          "plane" : "xz",
+          "type" : "standard"
+        },
+        "type" : "mirror"
+      },
+      "name" : "Rod low 3",
+      "suppressed" : false
+    },
+    {
+      "id" : "81651A28-B9E7-40D9-9C3D-70B9532FDC61",
+      "kind" : {
+        "bodies" : [
+          "851DAEBB-9128-496D-8E54-DAAB7C062779"
+        ],
+        "merge" : false,
+        "plane" : {
+          "offset" : "0",
+          "plane" : "xz",
+          "type" : "standard"
+        },
+        "type" : "mirror"
+      },
+      "name" : "Rod low 4",
+      "suppressed" : false
+    },
+    {
+      "id" : "A2D0915B-F7D5-418C-A04A-35DD472B2F80",
+      "kind" : {
+        "bodies" : [
+          "05EE3048-38BA-4BE2-B39B-B781F28384FE"
+        ],
+        "merge" : false,
+        "plane" : {
+          "offset" : "0",
+          "plane" : "yz",
+          "type" : "standard"
+        },
+        "type" : "mirror"
+      },
+      "name" : "Rod mid 2",
+      "suppressed" : false
+    },
+    {
+      "id" : "A50CDDBF-4CD5-4BF7-AD73-C9A1571AD874",
+      "kind" : {
+        "bodies" : [
+          "05EE3048-38BA-4BE2-B39B-B781F28384FE"
+        ],
+        "merge" : false,
+        "plane" : {
+          "offset" : "0",
+          "plane" : "xz",
+          "type" : "standard"
+        },
+        "type" : "mirror"
+      },
+      "name" : "Rod mid 3",
+      "suppressed" : false
+    },
+    {
+      "id" : "CE86EB42-63A9-46A7-84AD-30F0BDA7B384",
+      "kind" : {
+        "bodies" : [
+          "A50CDDBF-4CD5-4BF7-AD73-C9A1571AD874"
+        ],
+        "rotationAngle" : "90",
+        "rotationAxis" : {
+          "type" : "z"
+        },
+        "rotationCenter" : {
+          "x" : "0",
+          "y" : "0",
+          "z" : "0"
+        },
+        "translation" : {
+          "x" : "0",
+          "y" : "0",
+          "z" : "0"
+        },
+        "type" : "move"
+      },
+      "name" : "Turn rod mid 3",
+      "suppressed" : false
+    },
+    {
+      "id" : "DF3E16BF-787E-4124-B2FA-5CD932031C65",
+      "kind" : {
+        "bodies" : [
+          "A50CDDBF-4CD5-4BF7-AD73-C9A1571AD874"
+        ],
+        "merge" : false,
+        "plane" : {
+          "offset" : "0",
+          "plane" : "xz",
+          "type" : "standard"
+        },
+        "type" : "mirror"
+      },
+      "name" : "Rod mid 4",
       "suppressed" : false
     }
   ],

@@ -8,16 +8,31 @@
     "plate2-black.3mf": {"material": "SUNLU PETG HF", "colour": "black", "hex": "#000000", "preset": "Generic PETG HF @BBL A1M"},
     "plate3-white.3mf": {"material": "SUNLU PLA+", "colour": "white", "hex": "#FFFFFF", "preset": "SUNLU PLA+ @BBL A1M"}
   },
+  "process": {
+    "initial_layer_speed": ["30"]
+  },
+  "object_settings": {
+    "plate2-black.3mf": {"brim_type": "outer_only", "brim_width": "5"}
+  },
   "plates": {
-    "plate1-yellow.3mf": ["Head", "Rod top", "Rod mid", "Rod low"],
+    "plate1-yellow.3mf": ["Head", "Rod top", "Rod top 2", "Rod top 3", "Rod top 4", "Rod mid", "Rod mid 2", "Rod mid 3", "Rod mid 4", "Rod low", "Rod low 2", "Rod low 3", "Rod low 4"],
     "plate2-black.3mf": ["Stand", "Cross top", "Cross mid", "Cross low", "Pupils"],
     "plate3-white.3mf": ["Fire", "Eyes"]
   },
   "moves": {
     "Head": {"rotate": {"axis": "x", "angle": 180, "center": [0, 0, 0]}, "translate": [-50, 30, 117.5]},
-    "Rod top": {"translate": [-50, -45, -68.2]},
-    "Rod mid": {"translate": [10, -45, -30.2]},
-    "Rod low": {"translate": [62, -45, -6.2]},
+    "Rod top": {"rotate": [{"axis": "z", "angle": -45, "center": [0, 0, 0]}, {"axis": "y", "angle": 90, "center": [0, 0, 0]}], "translate": [-138.2, -12, 33.8]},
+    "Rod top 2": {"rotate": [{"axis": "z", "angle": -135, "center": [0, 0, 0]}, {"axis": "y", "angle": 90, "center": [0, 0, 0]}], "translate": [-138.2, -27, 33.8]},
+    "Rod top 3": {"rotate": [{"axis": "z", "angle": 45, "center": [0, 0, 0]}, {"axis": "y", "angle": 90, "center": [0, 0, 0]}], "translate": [-138.2, -42, 33.8]},
+    "Rod top 4": {"rotate": [{"axis": "z", "angle": 135, "center": [0, 0, 0]}, {"axis": "y", "angle": 90, "center": [0, 0, 0]}], "translate": [-138.2, -57, 33.8]},
+    "Rod mid": {"rotate": [{"axis": "y", "angle": 90, "center": [0, 0, 0]}], "translate": [-50.2, -12, 24.8]},
+    "Rod mid 2": {"rotate": [{"axis": "z", "angle": 180, "center": [0, 0, 0]}, {"axis": "y", "angle": 90, "center": [0, 0, 0]}], "translate": [-50.2, -27, 24.8]},
+    "Rod mid 3": {"rotate": [{"axis": "z", "angle": -90, "center": [0, 0, 0]}, {"axis": "y", "angle": 90, "center": [0, 0, 0]}], "translate": [-50.2, -42, 24.8]},
+    "Rod mid 4": {"rotate": [{"axis": "z", "angle": 90, "center": [0, 0, 0]}, {"axis": "y", "angle": 90, "center": [0, 0, 0]}], "translate": [-50.2, -57, 24.8]},
+    "Rod low": {"rotate": [{"axis": "z", "angle": -45, "center": [0, 0, 0]}, {"axis": "y", "angle": 90, "center": [0, 0, 0]}], "translate": [23.8, -12, 20.8]},
+    "Rod low 2": {"rotate": [{"axis": "z", "angle": -135, "center": [0, 0, 0]}, {"axis": "y", "angle": 90, "center": [0, 0, 0]}], "translate": [23.8, -27, 20.8]},
+    "Rod low 3": {"rotate": [{"axis": "z", "angle": 45, "center": [0, 0, 0]}, {"axis": "y", "angle": 90, "center": [0, 0, 0]}], "translate": [23.8, -42, 20.8]},
+    "Rod low 4": {"rotate": [{"axis": "z", "angle": 135, "center": [0, 0, 0]}, {"axis": "y", "angle": 90, "center": [0, 0, 0]}], "translate": [23.8, -57, 20.8]},
     "Stand": {"translate": [-45, 0, 0]},
     "Cross top": {"translate": [20, 35, -76]},
     "Cross mid": {"translate": [20, -30, -50]},

@@ -98,7 +98,7 @@ Then add the file name as `project` to `layout.json`, open the project with `reo
    python3 -I .claude/skills/3d-print/build_bambu_project.py "<model>/<project>" "<model>" "<scratchpad>/project-out.3mf"
    ```
    It swaps the shape of every part by the source file recorded in the project and keeps plates, positions, filaments and settings. Read the report: unchanged parts must show the same face count and bounds change 0, changed parts what is expected. Last line is `PROJECT CHANGED: <file>` or `PROJECT UNCHANGED`.
-2. A body was added or removed: the build cannot do that. Guide Alex to import the new plate file or delete the object in Bambu Studio, assign plate and filament, and save. **STOP** until saved.
+2. A body was added or removed: the build cannot do that. Build the project again with `new_bambu_project.py` as for a new model. Settings Alex saved in Bambu Studio are lost by that, so they must be in `layout.json` first.
 3. Unsaved check, if the project changed and Bambu Studio is running:
    ```
    python3 -I .claude/skills/3d-print/bambu_unsaved.py "<model>/<project>"
@@ -137,7 +137,8 @@ Never call a fit verified that Alex has not printed and confirmed.
 - The window must come back in the same place on the same monitor.
 - Quitting discards unsaved changes. Never close without the unsaved check.
 - Bambu Studio with unsaved work does not quit: it shows a save dialog I cannot click, and `reopen_bambu.sh` times out. Never send a second quit. Tell Alex what is unsaved and ask: close it himself, or force quit (`pkill -KILL -i bambustudio`), which only Alex may order. Never let that dialog save over a project file I built.
-- Do not edit print settings inside the project file. On load Bambu Studio applies its own preset values by preset name again, so such edits are silently dropped (seen 2026-11-22: wall speeds written into the file came back as the preset's 200/300). Choosing a different filament preset by name does work. A setting that must differ from the preset is changed by Alex in Bambu Studio and saved there.
+- Print settings that must differ from the preset go into `layout.json`, and `new_bambu_project.py` writes them: `process` (for example `{"initial_layer_speed": ["30"]}`) becomes a process preset embedded in the project, `object_settings` per plate file (for example `{"brim_type": "outer_only", "brim_width": "5"}`) becomes settings of that plate's object. Alex does not set them by hand. After reopening, read the value back from the session's `_temp_*.config`.
+- Never write a changed value straight into `Metadata/project_settings.config` without the embedded preset: on load Bambu Studio applies its own preset values by preset name again and the edit is silently dropped (seen 2026-11-22 with wall speeds, 2026-12-02 with first layer speed).
 - I cannot see inside Bambu Studio. What it shows, Alex has to confirm.
 
 ## When to stop and ask
