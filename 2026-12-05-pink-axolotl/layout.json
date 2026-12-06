@@ -1,0 +1,31 @@
+{
+  "design": "Pink axolotl",
+  "source": "pink-axolotl.fillet",
+  "project": "Pink axolotl.3mf",
+  "reference": "LDraw part 86879 Animal Axolotl Body, by Evert-Jan Boer, CC BY 4.0",
+  "printer": "Bambu Lab A1 mini 0.4 nozzle",
+  "filaments": {
+    "plate1-pink.3mf": {"material": "PETG matte", "colour": "pink", "hex": "#F29BB7", "preset": "Bambu PETG Matte @BBL A1M 0.4 nozzle"},
+    "plate2-lightblue.3mf": {"material": "PLA matte", "colour": "light blue", "hex": "#8EC5E8", "preset": "SUNLU PLA Matte @BBL A1M"},
+    "plate3-black.3mf": {"material": "PETG+", "colour": "black", "hex": "#000000", "preset": "Bambu PETG Basic @BBL A1M 0.4 nozzle"}
+  },
+  "process": {
+    "initial_layer_speed": ["30"]
+  },
+  "object_settings": {
+    "plate1-pink.3mf": {"enable_support": "1", "support_type": "tree(auto)", "support_on_build_plate_only": "1", "bridge_no_support": "1"},
+    "plate3-black.3mf": {"brim_type": "outer_only", "brim_width": "3"}
+  },
+  "plates": {
+    "plate1-pink.3mf": ["Axolotl", "Head"],
+    "plate2-lightblue.3mf": ["Base plate", "Round brick"],
+    "plate3-black.3mf": ["Eyes"]
+  },
+  "moves": {
+    "Axolotl": {"translate": [0, 0, -12.8]},
+    "Head": {"translate": [0, 20, -16]},
+    "Base plate": {"translate": [0, 0, 0]},
+    "Round brick": {"translate": [20, 0, -3.2]},
+    "Eyes": {"rotate": {"axis": "y", "angle": 90, "center": [0, 0, 0]}, "translate": [-17.6, 0, 16]}
+  }
+}

@@ -1,0 +1,1062 @@
+{
+  "bodyColors" : {
+    "6D183077-E65E-474A-83B3-937EBB3DAF37" : "#2A2A2A",
+    "CB09E29F-CEB4-4B4F-A9C3-91D40D34F59D" : "#8EC5E8",
+    "D95FB538-F128-4A79-8751-965E695FA5A5" : "#F29BB7",
+    "DB0CBB07-66ED-4C09-92E0-77B8A51F176F" : "#F29BB7",
+    "DFC55A97-6217-4922-9574-B48D9FA16128" : "#8EC5E8"
+  },
+  "features" : [
+    {
+      "id" : "DFC55A97-6217-4922-9574-B48D9FA16128",
+      "kind" : {
+        "dimensions" : [
+          "16",
+          "16",
+          "3.2"
+        ],
+        "kind" : "box",
+        "operation" : "newBody",
+        "plane" : {
+          "offset" : "0",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "4",
+          "y" : "0"
+        },
+        "targets" : [
+
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Base plate",
+      "suppressed" : false
+    },
+    {
+      "id" : "576B07A3-0E66-41D0-A497-C095AD3A95F9",
+      "kind" : {
+        "dimensions" : [
+          "stud_d",
+          "stud_h"
+        ],
+        "kind" : "cylinder",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "3.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "4",
+          "y" : "0"
+        },
+        "targets" : [
+          "DFC55A97-6217-4922-9574-B48D9FA16128"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Base stud",
+      "suppressed" : false
+    },
+    {
+      "id" : "CB09E29F-CEB4-4B4F-A9C3-91D40D34F59D",
+      "kind" : {
+        "dimensions" : [
+          "8",
+          "9.6"
+        ],
+        "kind" : "cylinder",
+        "operation" : "newBody",
+        "plane" : {
+          "offset" : "3.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "4",
+          "y" : "0"
+        },
+        "targets" : [
+
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Round brick",
+      "suppressed" : false
+    },
+    {
+      "id" : "1FA3DCBC-28C8-4CD5-974F-E94BCEBE8293",
+      "kind" : {
+        "dimensions" : [
+          "stud_d",
+          "stud_h"
+        ],
+        "kind" : "cylinder",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "12.8",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "4",
+          "y" : "0"
+        },
+        "targets" : [
+          "CB09E29F-CEB4-4B4F-A9C3-91D40D34F59D"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Round brick stud",
+      "suppressed" : false
+    },
+    {
+      "id" : "05EDB4BA-50CB-43DA-AEA8-34720DE11436",
+      "kind" : {
+        "dimensions" : [
+          "stud_d - black_grip",
+          "stud_d - black_grip",
+          "stud_h + 0.3"
+        ],
+        "kind" : "box",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "3.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "4",
+          "y" : "0"
+        },
+        "targets" : [
+          "CB09E29F-CEB4-4B4F-A9C3-91D40D34F59D"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Round brick socket",
+      "suppressed" : false
+    },
+    {
+      "id" : "D95FB538-F128-4A79-8751-965E695FA5A5",
+      "kind" : {
+        "dimensions" : [
+          "15.6",
+          "7.2",
+          "1.6"
+        ],
+        "kind" : "box",
+        "operation" : "newBody",
+        "plane" : {
+          "offset" : "12.8",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0.2",
+          "y" : "0"
+        },
+        "targets" : [
+
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Axolotl",
+      "suppressed" : false
+    },
+    {
+      "id" : "0C0822E1-BBC9-4BA9-BCA9-E433F83C833B",
+      "kind" : {
+        "dimensions" : [
+          "16",
+          "8",
+          "3.2"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "14.4",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Body shell",
+      "suppressed" : false
+    },
+    {
+      "id" : "BA0621FE-56FF-4343-AE3C-5648812466DD",
+      "kind" : {
+        "dimensions" : [
+          "14.4",
+          "8",
+          "1.6"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "17.6",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "-0.8",
+          "y" : "0"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Body roof",
+      "suppressed" : false
+    },
+    {
+      "id" : "670DC5D4-3B14-48A3-8582-ED89A80F4BAB",
+      "kind" : {
+        "dimensions" : [
+          "16",
+          "1.6",
+          "1.6"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "19.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "-1.6",
+          "y" : "0"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Back ridge",
+      "suppressed" : false
+    },
+    {
+      "id" : "1588EC13-35BF-4692-A3CB-B98B99ACB8EA",
+      "kind" : {
+        "dimensions" : [
+          "8",
+          "1.6",
+          "3.2"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "14.4",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "-12",
+          "y" : "0"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Tail low",
+      "suppressed" : false
+    },
+    {
+      "id" : "04BC2D11-7E4C-4D39-BE86-E3FA31C32DF5",
+      "kind" : {
+        "dimensions" : [
+          "4.8",
+          "1.6",
+          "1.6"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "17.6",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "-10.4",
+          "y" : "0"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Tail mid",
+      "suppressed" : false
+    },
+    {
+      "id" : "E172987A-4F76-485C-8D80-1126B89438B8",
+      "kind" : {
+        "dimensions" : [
+          "8",
+          "8",
+          "1.6"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "14.4",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "12",
+          "y" : "0"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Front plate",
+      "suppressed" : false
+    },
+    {
+      "id" : "DC1283D8-73A7-485B-BDC4-FEBC34E291F3",
+      "kind" : {
+        "dimensions" : [
+          "1.6",
+          "11.2",
+          "1.6"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "17.6",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "7.2",
+          "y" : "0"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Gill bar low",
+      "suppressed" : false
+    },
+    {
+      "id" : "59E20357-FE2F-4C0B-82C2-178BCC083781",
+      "kind" : {
+        "dimensions" : [
+          "1.6",
+          "14.4",
+          "1.6"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "19.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "7.2",
+          "y" : "0"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Gill bar wide",
+      "suppressed" : false
+    },
+    {
+      "id" : "7428F0B3-1CBD-495D-A02F-F012E1EE9AFF",
+      "kind" : {
+        "dimensions" : [
+          "1.6",
+          "3.2",
+          "1.6"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "20.8",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "7.2",
+          "y" : "2.4"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Gill up a",
+      "suppressed" : false
+    },
+    {
+      "id" : "44E1E4E6-13B7-49D3-9C92-A7B70D45541D",
+      "kind" : {
+        "dimensions" : [
+          "1.6",
+          "1.6",
+          "1.6"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "22.4",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "7.2",
+          "y" : "3.2"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Gill up b",
+      "suppressed" : false
+    },
+    {
+      "id" : "8A6AE402-C3A4-48B1-8FA3-A57324CB92C0",
+      "kind" : {
+        "dimensions" : [
+          "4.8",
+          "1.8",
+          "1.6"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "14.4",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "2.4",
+          "y" : "4.7"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Leg front",
+      "suppressed" : false
+    },
+    {
+      "id" : "81254971-5946-4821-B21D-2A67FD021547",
+      "kind" : {
+        "dimensions" : [
+          "1.6",
+          "1.8",
+          "1.6"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "14.4",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "2.4",
+          "y" : "6.3"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Leg front tip",
+      "suppressed" : false
+    },
+    {
+      "id" : "33A39BC8-C5E0-4FBD-B22D-F9BD07C0C73B",
+      "kind" : {
+        "dimensions" : [
+          "4.8",
+          "1.8",
+          "1.6"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "14.4",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "-4.8",
+          "y" : "4.7"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Leg back",
+      "suppressed" : false
+    },
+    {
+      "id" : "A1EC456C-E48A-4EB0-856F-037FAD4E5F79",
+      "kind" : {
+        "dimensions" : [
+          "1.6",
+          "1.8",
+          "1.6"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "14.4",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "-4.8",
+          "y" : "6.3"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Leg back tip",
+      "suppressed" : false
+    },
+    {
+      "id" : "E3EFC723-A0BE-4B94-9C9D-480A7DFAFABD",
+      "kind" : {
+        "dimensions" : [
+          "2.2",
+          "1.6",
+          "1.8"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "12.8",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "8.9",
+          "y" : "2.4"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Chin foot",
+      "suppressed" : false
+    },
+    {
+      "id" : "9A464573-3AC4-4A90-9C45-7151BD2B45BD",
+      "kind" : {
+        "bodies" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "merge" : true,
+        "plane" : {
+          "offset" : "0",
+          "plane" : "xz",
+          "type" : "standard"
+        },
+        "type" : "mirror"
+      },
+      "name" : "Mirror sides",
+      "suppressed" : false
+    },
+    {
+      "id" : "62EE29FB-777A-4C02-A47A-8E78B80F4C3D",
+      "kind" : {
+        "plane" : {
+          "offset" : "0",
+          "plane" : "xz",
+          "type" : "standard"
+        },
+        "shapes" : [
+          {
+            "construction" : false,
+            "id" : "D24D8221-8C73-4371-A1A4-364B204B78DC",
+            "kind" : {
+              "closed" : true,
+              "type" : "polyline",
+              "vertices" : [
+                {
+                  "x" : "7.8",
+                  "y" : "12.8"
+                },
+                {
+                  "x" : "7.8",
+                  "y" : "14.6"
+                },
+                {
+                  "x" : "9",
+                  "y" : "14.6"
+                },
+                {
+                  "x" : "9",
+                  "y" : "14.4"
+                },
+                {
+                  "x" : "8",
+                  "y" : "12.8"
+                }
+              ]
+            }
+          }
+        ],
+        "type" : "sketch"
+      },
+      "name" : "Chin slope profile",
+      "suppressed" : false
+    },
+    {
+      "id" : "831B8F6B-9B72-433E-BB07-9798E3AC09D3",
+      "kind" : {
+        "distance" : "3.2",
+        "operation" : "join",
+        "regions" : [
+          {
+            "x" : 8.275,
+            "y" : 14.1125
+          }
+        ],
+        "sketch" : "62EE29FB-777A-4C02-A47A-8E78B80F4C3D",
+        "symmetric" : true,
+        "taper" : "0",
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "extrude"
+      },
+      "name" : "Chin slope",
+      "suppressed" : false
+    },
+    {
+      "id" : "703C6989-0B30-4BAC-B74A-8F62887A3972",
+      "kind" : {
+        "dimensions" : [
+          "8 + stud_d - socket_grip",
+          "stud_d - socket_grip",
+          "4.8"
+        ],
+        "kind" : "box",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "12.8",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Belly cavity",
+      "suppressed" : false
+    },
+    {
+      "id" : "0F03ECE3-8FF6-47ED-9F9A-45696EEFA260",
+      "kind" : {
+        "dimensions" : [
+          "8 - stud_d",
+          "5"
+        ],
+        "kind" : "cylinder",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "12.8",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "0"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Belly pin",
+      "suppressed" : false
+    },
+    {
+      "id" : "A6057B58-02C1-43A3-AF37-6D38282847F9",
+      "kind" : {
+        "dimensions" : [
+          "stud_d",
+          "stud_h"
+        ],
+        "kind" : "cylinder",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "16",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "12",
+          "y" : "0"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Neck stud",
+      "suppressed" : false
+    },
+    {
+      "id" : "B4611D63-951D-4E60-8373-AD13C9B3114F",
+      "kind" : {
+        "dimensions" : [
+          "2.8",
+          "1.4"
+        ],
+        "kind" : "cylinder",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "14.4",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "12",
+          "y" : "0"
+        },
+        "targets" : [
+          "D95FB538-F128-4A79-8751-965E695FA5A5"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Stud recess",
+      "suppressed" : false
+    },
+    {
+      "id" : "F3231D41-96EB-48DE-BEA9-75929999E207",
+      "kind" : {
+        "body" : "D95FB538-F128-4A79-8751-965E695FA5A5",
+        "edges" : [
+          {
+            "body" : "D95FB538-F128-4A79-8751-965E695FA5A5",
+            "signature" : {
+              "curve" : "line",
+              "end" : {
+                "x" : 16,
+                "y" : -4,
+                "z" : 16
+              },
+              "length" : 1.6,
+              "mid" : {
+                "x" : 16,
+                "y" : -4,
+                "z" : 15.200000000000001
+              },
+              "radius" : 0,
+              "start" : {
+                "x" : 16,
+                "y" : -4,
+                "z" : 14.4
+              },
+              "tangent" : {
+                "x" : 0,
+                "y" : 0,
+                "z" : 1
+              }
+            }
+          },
+          {
+            "body" : "D95FB538-F128-4A79-8751-965E695FA5A5",
+            "signature" : {
+              "curve" : "line",
+              "end" : {
+                "x" : 16,
+                "y" : 4,
+                "z" : 16
+              },
+              "length" : 1.6,
+              "mid" : {
+                "x" : 16,
+                "y" : 4,
+                "z" : 15.200000000000001
+              },
+              "radius" : 0,
+              "start" : {
+                "x" : 16,
+                "y" : 4,
+                "z" : 14.4
+              },
+              "tangent" : {
+                "x" : 0,
+                "y" : 0,
+                "z" : 1
+              }
+            }
+          }
+        ],
+        "size" : "0.8",
+        "type" : "fillet"
+      },
+      "name" : "Round front corners",
+      "suppressed" : false
+    },
+    {
+      "id" : "DB0CBB07-66ED-4C09-92E0-77B8A51F176F",
+      "kind" : {
+        "dimensions" : [
+          "8",
+          "8",
+          "3.2"
+        ],
+        "kind" : "box",
+        "operation" : "newBody",
+        "plane" : {
+          "offset" : "16",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "12",
+          "y" : "0"
+        },
+        "targets" : [
+
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Head",
+      "suppressed" : false
+    },
+    {
+      "id" : "99B8EB74-50B3-461C-A119-D0FF0A1D7CF6",
+      "kind" : {
+        "dimensions" : [
+          "stud_d",
+          "stud_h"
+        ],
+        "kind" : "cylinder",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "19.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "12",
+          "y" : "0"
+        },
+        "targets" : [
+          "DB0CBB07-66ED-4C09-92E0-77B8A51F176F"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Head stud",
+      "suppressed" : false
+    },
+    {
+      "id" : "E1068C0E-04E5-47DA-B877-6F57AB8F87BB",
+      "kind" : {
+        "dimensions" : [
+          "stud_d - socket_grip",
+          "stud_d - socket_grip",
+          "stud_h + 0.3"
+        ],
+        "kind" : "box",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "16",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "12",
+          "y" : "0"
+        },
+        "targets" : [
+          "DB0CBB07-66ED-4C09-92E0-77B8A51F176F"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Head socket",
+      "suppressed" : false
+    },
+    {
+      "id" : "131E9BF6-5B33-4964-A8F9-96A836A2797F",
+      "kind" : {
+        "dimensions" : [
+          "1.3",
+          "eye_w + 2*eye_clr",
+          "eye_w + 2*eye_clr"
+        ],
+        "kind" : "box",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "17.6 - eye_w/2 - eye_clr",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "15.45",
+          "y" : "2.4"
+        },
+        "targets" : [
+          "DB0CBB07-66ED-4C09-92E0-77B8A51F176F"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Eye pocket left",
+      "suppressed" : false
+    },
+    {
+      "id" : "68910DEE-E118-4C9C-9A13-8941D8ADB9F7",
+      "kind" : {
+        "dimensions" : [
+          "1.3",
+          "eye_w + 2*eye_clr",
+          "eye_w + 2*eye_clr"
+        ],
+        "kind" : "box",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "17.6 - eye_w/2 - eye_clr",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "15.45",
+          "y" : "-2.4"
+        },
+        "targets" : [
+          "DB0CBB07-66ED-4C09-92E0-77B8A51F176F"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Eye pocket right",
+      "suppressed" : false
+    },
+    {
+      "id" : "6D183077-E65E-474A-83B3-937EBB3DAF37",
+      "kind" : {
+        "dimensions" : [
+          "1.2",
+          "eye_w",
+          "eye_w"
+        ],
+        "kind" : "box",
+        "operation" : "newBody",
+        "plane" : {
+          "offset" : "17.6 - eye_w/2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "15.4",
+          "y" : "2.4"
+        },
+        "targets" : [
+
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Eyes",
+      "suppressed" : false
+    },
+    {
+      "id" : "08502AE4-E7DE-43D4-A6FC-5B5096C5AC9C",
+      "kind" : {
+        "dimensions" : [
+          "1.2",
+          "eye_w",
+          "eye_w"
+        ],
+        "kind" : "box",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "17.6 - eye_w/2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "15.4",
+          "y" : "-2.4"
+        },
+        "targets" : [
+          "6D183077-E65E-474A-83B3-937EBB3DAF37"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Eye right",
+      "suppressed" : false
+    }
+  ],
+  "formatVersion" : 1,
+  "name" : "Pink axolotl",
+  "parameters" : [
+    {
+      "comment" : "Stud diameter, all studs; raise for tighter fit",
+      "expression" : "4.8",
+      "id" : "602E8FB5-1613-4069-8B0A-1E5E4EFA586F",
+      "name" : "stud_d"
+    },
+    {
+      "comment" : "Stud height",
+      "expression" : "1.7",
+      "id" : "77D7882F-F9DC-4313-B060-609C0350264A",
+      "name" : "stud_h"
+    },
+    {
+      "comment" : "Pink stud sockets (body and head): square side is stud_d minus this. Raise if loose, lower if too tight",
+      "expression" : "0.15",
+      "id" : "03284952-1C87-46E1-B002-26494D65DC04",
+      "name" : "socket_grip"
+    },
+    {
+      "comment" : "Black round brick socket: square side is stud_d minus this. Raise if loose, lower if too tight",
+      "expression" : "0.1",
+      "id" : "6A089896-66DB-40C7-94F1-9179F9E799F3",
+      "name" : "black_grip"
+    },
+    {
+      "comment" : "Side of the square black eye inserts",
+      "expression" : "1.6",
+      "id" : "6D95A82C-C679-477B-9EB0-6C948372DF9E",
+      "name" : "eye_w"
+    },
+    {
+      "comment" : "Gap per side between eye insert and its pocket in the head; lower for tighter press fit",
+      "expression" : "0.05",
+      "id" : "FAE63541-50DB-4281-B21E-D6FEFF370005",
+      "name" : "eye_clr"
+    }
+  ],
+  "printer" : "bambu-a1-mini",
+  "units" : "mm"
+}
