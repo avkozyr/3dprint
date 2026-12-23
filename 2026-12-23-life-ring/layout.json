@@ -1,0 +1,21 @@
+{
+  "design": "Life ring",
+  "source": "life-ring.fillet",
+  "reference": "LDraw part 30340 Minifig Life Ring, by Michael Heidemann, CC BY 4.0",
+  "printer": "Bambu Lab A1 mini 0.4 nozzle",
+  "filaments": {
+    "plate1-pink.3mf": {"material": "PETG matte", "colour": "pink", "hex": "#F29BB7", "preset": "Bambu PETG Matte @BBL A1M 0.4 nozzle"}
+  },
+  "process": {
+    "initial_layer_speed": ["30"]
+  },
+  "object_settings": {
+    "plate1-pink.3mf": {"enable_support": "1", "support_type": "tree(auto)", "support_on_build_plate_only": "1", "brim_type": "outer_only", "brim_width": "3"}
+  },
+  "plates": {
+    "plate1-pink.3mf": ["Life ring"]
+  },
+  "moves": {
+    "Life ring": {"translate": [0, 0, 0]}
+  }
+}

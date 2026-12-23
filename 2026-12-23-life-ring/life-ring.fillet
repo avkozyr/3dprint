@@ -1,0 +1,369 @@
+{
+  "bodyColors" : {
+    "B8BBF1CC-DE75-4BA3-89DC-AB77222F3D52" : "#F29BB7"
+  },
+  "features" : [
+    {
+      "id" : "08AEAFA2-0DFD-441E-9E28-5DCB2D6B67B2",
+      "kind" : {
+        "plane" : {
+          "offset" : "0",
+          "plane" : "xz",
+          "type" : "standard"
+        },
+        "shapes" : [
+          {
+            "construction" : false,
+            "id" : "A26F274E-3252-4D5A-BD3F-95B513838D39",
+            "kind" : {
+              "end" : {
+                "x" : "6.2",
+                "y" : "3"
+              },
+              "start" : {
+                "x" : "4.8",
+                "y" : "1.6"
+              },
+              "through" : {
+                "x" : "5.2101",
+                "y" : "2.5899"
+              },
+              "type" : "arc"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "78F35C34-C4D8-4500-ADCD-BAC16E8B647A",
+            "kind" : {
+              "a" : {
+                "x" : "6.2",
+                "y" : "3"
+              },
+              "b" : {
+                "x" : "6.4",
+                "y" : "2.8"
+              },
+              "type" : "line"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "28AA4BE9-51B8-43BC-9289-5FB007FB8246",
+            "kind" : {
+              "a" : {
+                "x" : "6.4",
+                "y" : "2.8"
+              },
+              "b" : {
+                "x" : "7.2",
+                "y" : "2.8"
+              },
+              "type" : "line"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "861D7A51-8C99-4B56-AD1F-FA4AE1AC991B",
+            "kind" : {
+              "a" : {
+                "x" : "7.2",
+                "y" : "2.8"
+              },
+              "b" : {
+                "x" : "7.6",
+                "y" : "3.1"
+              },
+              "type" : "line"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "C775D0C1-B0F0-4F30-8796-FC8E226EBA02",
+            "kind" : {
+              "a" : {
+                "x" : "7.6",
+                "y" : "3.1"
+              },
+              "b" : {
+                "x" : "8",
+                "y" : "3.2"
+              },
+              "type" : "line"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "9190A9F3-B1E3-42E4-9C43-5640CB5A4ABA",
+            "kind" : {
+              "end" : {
+                "x" : "9.6",
+                "y" : "1.6"
+              },
+              "start" : {
+                "x" : "8",
+                "y" : "3.2"
+              },
+              "through" : {
+                "x" : "9.1314",
+                "y" : "2.7314"
+              },
+              "type" : "arc"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "C88DD888-D72E-442D-A96E-D8379338C401",
+            "kind" : {
+              "end" : {
+                "x" : "8",
+                "y" : "0"
+              },
+              "start" : {
+                "x" : "9.6",
+                "y" : "1.6"
+              },
+              "through" : {
+                "x" : "9.1314",
+                "y" : "0.4686"
+              },
+              "type" : "arc"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "36D37243-3C9C-4E2B-BA89-D4A5646564A7",
+            "kind" : {
+              "a" : {
+                "x" : "8",
+                "y" : "0"
+              },
+              "b" : {
+                "x" : "7.6",
+                "y" : "0.1"
+              },
+              "type" : "line"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "7FFEDCC4-C715-480E-84DA-9B8244804853",
+            "kind" : {
+              "a" : {
+                "x" : "7.6",
+                "y" : "0.1"
+              },
+              "b" : {
+                "x" : "7.2",
+                "y" : "0.4"
+              },
+              "type" : "line"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "B6183E77-EFEF-4699-8A37-1085333FF473",
+            "kind" : {
+              "a" : {
+                "x" : "7.2",
+                "y" : "0.4"
+              },
+              "b" : {
+                "x" : "6.4",
+                "y" : "0.4"
+              },
+              "type" : "line"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "F30CE3FE-FD87-4597-9456-539DD374218C",
+            "kind" : {
+              "a" : {
+                "x" : "6.4",
+                "y" : "0.4"
+              },
+              "b" : {
+                "x" : "6.2",
+                "y" : "0.2"
+              },
+              "type" : "line"
+            }
+          },
+          {
+            "construction" : false,
+            "id" : "D7DC91EE-D133-4F41-BB7D-0B3FE463FAE9",
+            "kind" : {
+              "end" : {
+                "x" : "4.8",
+                "y" : "1.6"
+              },
+              "start" : {
+                "x" : "6.2",
+                "y" : "0.2"
+              },
+              "through" : {
+                "x" : "5.2101",
+                "y" : "0.6101"
+              },
+              "type" : "arc"
+            }
+          }
+        ],
+        "type" : "sketch"
+      },
+      "name" : "Ring profile",
+      "suppressed" : false
+    },
+    {
+      "id" : "B8BBF1CC-DE75-4BA3-89DC-AB77222F3D52",
+      "kind" : {
+        "angle" : "360",
+        "axis" : {
+          "type" : "y"
+        },
+        "operation" : "newBody",
+        "regions" : [
+          {
+            "x" : 8.100000000000001,
+            "y" : 1.5333333333333332
+          }
+        ],
+        "sketch" : "08AEAFA2-0DFD-441E-9E28-5DCB2D6B67B2",
+        "targets" : [
+
+        ],
+        "type" : "revolve"
+      },
+      "name" : "Life ring",
+      "suppressed" : false
+    },
+    {
+      "id" : "201E364B-0FDD-4DA3-96C6-53F718E5B299",
+      "kind" : {
+        "dimensions" : [
+          "6.4",
+          "3.2"
+        ],
+        "kind" : "cylinder",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "0",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "7.6"
+        },
+        "targets" : [
+          "B8BBF1CC-DE75-4BA3-89DC-AB77222F3D52"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Knob",
+      "suppressed" : false
+    },
+    {
+      "id" : "3DCF296B-D435-4517-AC66-9A542B225A2C",
+      "kind" : {
+        "dimensions" : [
+          "stud_d",
+          "stud_h"
+        ],
+        "kind" : "cylinder",
+        "operation" : "join",
+        "plane" : {
+          "offset" : "3.2",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "7.6"
+        },
+        "targets" : [
+          "B8BBF1CC-DE75-4BA3-89DC-AB77222F3D52"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Stud",
+      "suppressed" : false
+    },
+    {
+      "id" : "27DC74DE-B59F-4A4C-BDE4-962F4ED1CAA1",
+      "kind" : {
+        "dimensions" : [
+          "3.2",
+          "1.6 + stud_h + 1"
+        ],
+        "kind" : "cylinder",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "1.6",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "7.6"
+        },
+        "targets" : [
+          "B8BBF1CC-DE75-4BA3-89DC-AB77222F3D52"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Stud bore",
+      "suppressed" : false
+    },
+    {
+      "id" : "A1A3EC58-23F0-42D6-B94A-E95D652EDDCA",
+      "kind" : {
+        "dimensions" : [
+          "stud_d + socket_clr",
+          "2.6"
+        ],
+        "kind" : "cylinder",
+        "operation" : "cut",
+        "plane" : {
+          "offset" : "-1",
+          "plane" : "xy",
+          "type" : "standard"
+        },
+        "position" : {
+          "x" : "0",
+          "y" : "7.6"
+        },
+        "targets" : [
+          "B8BBF1CC-DE75-4BA3-89DC-AB77222F3D52"
+        ],
+        "type" : "primitive"
+      },
+      "name" : "Socket",
+      "suppressed" : false
+    }
+  ],
+  "formatVersion" : 1,
+  "name" : "Life ring",
+  "parameters" : [
+    {
+      "comment" : "Stud outer diameter, fits real brick sockets",
+      "expression" : "4.8",
+      "id" : "7F16212D-3B66-4A7A-84BB-0FA0BC5CB5B9",
+      "name" : "stud_d"
+    },
+    {
+      "comment" : "Stud height above knob top",
+      "expression" : "1.6",
+      "id" : "C0075CF0-B2D2-46CD-BF64-828FD5E2E5FF",
+      "name" : "stud_h"
+    },
+    {
+      "comment" : "Added to socket diameter under knob; smaller = tighter on a real stud",
+      "expression" : "0.05",
+      "id" : "B0BDD0E4-E8DD-4420-88F5-619545AC965F",
+      "name" : "socket_clr"
+    }
+  ],
+  "printer" : "bambu-a1-mini",
+  "units" : "mm"
+}
