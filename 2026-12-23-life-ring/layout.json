@@ -1,6 +1,7 @@
 {
   "design": "Life ring",
   "source": "life-ring.fillet",
+  "project": "Life ring.3mf",
   "reference": "LDraw part 30340 Minifig Life Ring, by Michael Heidemann, CC BY 4.0",
   "printer": "Bambu Lab A1 mini 0.4 nozzle",
   "filaments": {
